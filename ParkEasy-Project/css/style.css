@@ -1,0 +1,471 @@
+
+/* =========================
+   1. Global Theme
+   ========================= */
+
+:root {
+    --background: #16181D;
+    --surface: #272B33;
+    --surface-hover: #383D46;
+
+    --primary: #C5F467;
+    --primary-hover: #B3E350;
+
+    --text-primary: #F5F5F5;
+    --text-secondary: #A1A1AA;
+
+    --available: #C5F467;
+    --full: #F87171;
+    --unknown: #A1A1AA;
+
+    --border: #383D46;
+    --radius: 16px;
+}
+
+/* =========================
+   2. Global Styles
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button,
+select {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.accent {
+    color: var(--primary);
+}
+
+/* =========================
+   3. Navigation
+   ========================= */
+
+.header {
+    background: var(--background);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    min-height: 75px;
+    padding: 15px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-right: 10px;
+    background: var(--primary);
+    color: var(--background);
+    border-radius: 10px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.location {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+/* =========================
+   4. Hero Section
+   ========================= */
+
+.hero {
+    padding: 85px 0;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 76px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: var(--text-secondary);
+    max-width: 500px;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--primary);
+    color: var(--background);
+    padding: 14px 25px;
+    min-height: 48px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.primary-button:hover {
+    background: var(--primary-hover);
+}
+
+/* =========================
+   5. Parking and Filters
+   ========================= */
+
+.parking-section {
+    padding-bottom: 60px;
+    scroll-margin-top: 20px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-size: 26px;
+}
+
+#result-count,
+.demo-notice {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.demo-notice {
+    margin-bottom: 20px;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.filters input,
+.filters select {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text-primary);
+}
+
+.filters input::placeholder {
+    color: var(--text-secondary);
+}
+
+/* =========================
+   6. Parking Cards
+   ========================= */
+
+.parking-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.parking-card {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: var(--surface);
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: border-color 0.2s;
+}
+
+.parking-card:hover {
+    border-color: var(--primary);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.parking-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background: var(--surface-hover);
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 22px;
+    border-radius: 12px;
+}
+
+.card-header h3 {
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.card-location {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.status {
+    width: fit-content;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: var(--surface-hover);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.available {
+    color: var(--available);
+}
+
+.status.full {
+    color: var(--full);
+}
+
+.status.unknown {
+    color: var(--unknown);
+}
+
+.spaces {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.space-number {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.space-label {
+    font-size: 14px;
+}
+
+.capacity,
+.updated {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.progress-bar {
+    height: 6px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: var(--surface-hover);
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 10px;
+    background: var(--primary);
+}
+
+.directions-button {
+    display: block;
+    margin-top: auto;
+    padding: 13px;
+    text-align: center;
+    background: var(--primary);
+    color: var(--background);
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.directions-button:hover {
+    background: var(--primary-hover);
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-secondary);
+}
+
+/* =========================
+   7. About and Footer
+   ========================= */
+
+.about-section {
+    border-top: 1px solid var(--border);
+    padding: 40px 0;
+}
+
+.about-section h2 {
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    max-width: 650px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+}
+
+.footer {
+    padding: 30px 15px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+/* =========================
+   8. Tablet Layout
+   ========================= */
+
+@media (max-width: 900px) {
+
+    .parking-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =========================
+   9. Mobile Layout
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        padding: 10px 0;
+    }
+
+    .location {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .primary-button {
+        width: 100%;
+    }
+
+    .filters {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .filters input {
+        grid-column: 1 / -1;
+    }
+
+    .parking-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .parking-card {
+        padding: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+}
