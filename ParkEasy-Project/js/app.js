@@ -3,7 +3,6 @@
 // PARKEASY - FRONTEND APPLICATION
 // ==========================================
 
-
 // 1. HTML ELEMENTS
 
 const parkingList = document.getElementById("parking-list");
@@ -19,7 +18,24 @@ const noResults = document.getElementById("no-results");
 let parkingLocations = [];
 
 
-// 3. LOAD PARKING DATA FROM FLASK API
+// 3. HELPER FUNCTION
+
+function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, function (character) {
+        const entities = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        };
+
+        return entities[character];
+    });
+}
+
+
+// 4. LOAD PARKING DATA FROM FLASK API
 
 async function loadParking() {
 
@@ -31,7 +47,13 @@ async function loadParking() {
             throw new Error("Failed to load parking spaces");
         }
 
-        parkingLocations = await response.json();
+        const data = await response.json();
+
+        if (!Array.isArray(data)) {
+            throw new Error("Invalid parking data received");
+        }
+
+        parkingLocations = data;
 
         filterParking();
 
@@ -40,7 +62,7 @@ async function loadParking() {
         console.error("Parking API error:", error);
 
         parkingList.innerHTML = "";
-        resultCount.textContent = "Unable to load parking data";
+        resultCount.textContent = "Unavailable";
 
         noResults.hidden = false;
         noResults.textContent =
@@ -51,11 +73,14 @@ async function loadParking() {
 }
 
 
-// 4. AVAILABILITY LOGIC
+// 5. AVAILABILITY LOGIC
 
 function getReportAge(parking) {
 
-    if (parking.reportedAt === null) {
+    if (
+        parking.reportedAt === null ||
+        parking.reportedAt === undefined
+    ) {
         return null;
     }
 
@@ -71,12 +96,13 @@ function getStatus(parking) {
     if (
         age === null ||
         age > 60 ||
-        parking.available === null
+        parking.available === null ||
+        parking.available === undefined
     ) {
         return "unknown";
     }
 
-    if (parking.available === 0) {
+    if (Number(parking.available) <= 0) {
         return "full";
     }
 
@@ -85,7 +111,7 @@ function getStatus(parking) {
 }
 
 
-// 5. CREATE PARKING CARD
+// 6. CREATE PARKING CARD
 
 function createParkingCard(parking) {
 
@@ -96,17 +122,25 @@ function createParkingCard(parking) {
         status.charAt(0).toUpperCase() + status.slice(1);
 
     const freeSpaces =
-        status === "unknown" ? "—" : parking.available;
-
-    const percentage =
         status === "unknown"
-            ? 0
-            : (parking.available / parking.capacity) * 100;
+            ? "—"
+            : Number(parking.available);
+
+    const capacity = Number(parking.capacity) || 0;
+
+    let percentage = 0;
+
+    if (status !== "unknown" && capacity > 0) {
+        percentage = Math.max(
+            0,
+            Math.min(100, (Number(parking.available) / capacity) * 100)
+        );
+    }
 
     const updateText =
         age === null
             ? "No availability report"
-            : `Reported ${Math.floor(age)} min ago` +
+            : `Reported ${Math.max(0, Math.floor(age))} min ago` +
               (status === "unknown" ? " — outdated" : "");
 
     const mapsUrl =
@@ -115,39 +149,58 @@ function createParkingCard(parking) {
             "parking near " + parking.area + ", Tirana, Albania"
         );
 
+    const cardClass =
+        status === "full" ? "parking-card is-full" : "parking-card";
+
     return `
-        <article class="parking-card">
+        <article class="${cardClass}">
 
-            <div class="card-header">
+            <div class="card-top">
 
-                <div class="parking-icon">P</div>
+                <div class="card-header">
 
-                <div>
-                    <h3>${parking.name}</h3>
+                    <div class="parking-icon">P</div>
 
-                    <p class="card-location">
-                        ${parking.area}, Tirana
-                    </p>
+                    <div>
+                        <h3>${escapeHTML(parking.name)}</h3>
+
+                        <p class="card-location">
+                            ${escapeHTML(parking.area)}, Tirana
+                        </p>
+                    </div>
+
                 </div>
+
+                <span class="status ${status}">
+                    ${statusText}
+                </span>
 
             </div>
 
-            <span class="status ${status}">
-                ${statusText}
-            </span>
-
             <div class="spaces">
 
-                <span class="space-number">
-                    ${freeSpaces}
-                </span>
+                <div class="space-main">
 
-                <div>
-                    <p class="space-label">Free spaces</p>
+                    <span class="space-number">
+                        ${freeSpaces}
+                    </span>
+
+                    <span class="space-label">
+                        Free spaces
+                    </span>
+
+                </div>
+
+                <div class="space-meta">
 
                     <p class="capacity">
-                        ${parking.capacity} total capacity
+                        ${capacity} total capacity
                     </p>
+
+                    <p class="updated">
+                        ${updateText}
+                    </p>
+
                 </div>
 
             </div>
@@ -161,14 +214,12 @@ function createParkingCard(parking) {
 
             </div>
 
-            <p class="updated">${updateText}</p>
-
             <a class="directions-button"
                href="${mapsUrl}"
                target="_blank"
                rel="noopener noreferrer">
 
-                Explore area on Maps &rarr;
+                Explore area on Maps <span aria-hidden="true">→</span>
 
             </a>
 
@@ -178,7 +229,7 @@ function createParkingCard(parking) {
 }
 
 
-// 6. DISPLAY PARKING LOCATIONS
+// 7. DISPLAY PARKING LOCATIONS
 
 function displayParking(locations) {
 
@@ -201,7 +252,7 @@ function displayParking(locations) {
 }
 
 
-// 7. SEARCH AND FILTERS
+// 8. SEARCH AND FILTERS
 
 function filterParking() {
 
@@ -214,9 +265,12 @@ function filterParking() {
     const filteredLocations = parkingLocations.filter(
         function (parking) {
 
+            const name = String(parking.name ?? "").toLowerCase();
+            const area = String(parking.area ?? "").toLowerCase();
+
             const matchesSearch =
-                parking.name.toLowerCase().includes(search) ||
-                parking.area.toLowerCase().includes(search);
+                name.includes(search) ||
+                area.includes(search);
 
             const matchesArea =
                 selectedArea === "all" ||
@@ -240,7 +294,7 @@ function filterParking() {
 }
 
 
-// 8. EVENT LISTENERS
+// 9. EVENT LISTENERS
 
 searchInput.addEventListener("input", filterParking);
 
@@ -249,11 +303,11 @@ areaFilter.addEventListener("change", filterParking);
 statusFilter.addEventListener("change", filterParking);
 
 
-// 9. INITIAL PAGE LOAD
+// 10. INITIAL PAGE LOAD
 
 loadParking();
 
 
-// 10. REFRESH PARKING DATA EVERY MINUTE
+// 11. REFRESH PARKING DATA EVERY MINUTE
 
 setInterval(loadParking, 60000);
