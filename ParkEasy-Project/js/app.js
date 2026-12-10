@@ -1,7 +1,10 @@
 
+// ==========================================
+// PARKEASY - FRONTEND APPLICATION
+// ==========================================
 
-// 1. HTML Elements
 
+// 1. HTML ELEMENTS
 
 const parkingList = document.getElementById("parking-list");
 const searchInput = document.getElementById("search-input");
@@ -11,19 +14,58 @@ const resultCount = document.getElementById("result-count");
 const noResults = document.getElementById("no-results");
 
 
+// 2. PARKING DATA
 
-// 2. Availability Logic
+let parkingLocations = [];
 
+
+// 3. LOAD PARKING DATA FROM FLASK API
+
+async function loadParking() {
+
+    try {
+
+        const response = await fetch("/api/parking-spaces");
+
+        if (!response.ok) {
+            throw new Error("Failed to load parking spaces");
+        }
+
+        parkingLocations = await response.json();
+
+        filterParking();
+
+    } catch (error) {
+
+        console.error("Parking API error:", error);
+
+        parkingList.innerHTML = "";
+        resultCount.textContent = "Unable to load parking data";
+
+        noResults.hidden = false;
+        noResults.textContent =
+            "Could not connect to the ParkEasy server.";
+
+    }
+
+}
+
+
+// 4. AVAILABILITY LOGIC
 
 function getReportAge(parking) {
+
     if (parking.reportedAt === null) {
         return null;
     }
 
     return (Date.now() - parking.reportedAt) / 60000;
+
 }
 
+
 function getStatus(parking) {
+
     const age = getReportAge(parking);
 
     if (
@@ -39,12 +81,11 @@ function getStatus(parking) {
     }
 
     return "available";
+
 }
 
 
-
-// 3. Create Parking Card
-
+// 5. CREATE PARKING CARD
 
 function createParkingCard(parking) {
 
@@ -78,14 +119,17 @@ function createParkingCard(parking) {
         <article class="parking-card">
 
             <div class="card-header">
+
                 <div class="parking-icon">P</div>
 
                 <div>
                     <h3>${parking.name}</h3>
+
                     <p class="card-location">
                         ${parking.area}, Tirana
                     </p>
                 </div>
+
             </div>
 
             <span class="status ${status}">
@@ -93,6 +137,7 @@ function createParkingCard(parking) {
             </span>
 
             <div class="spaces">
+
                 <span class="space-number">
                     ${freeSpaces}
                 </span>
@@ -104,12 +149,16 @@ function createParkingCard(parking) {
                         ${parking.capacity} total capacity
                     </p>
                 </div>
+
             </div>
 
-            <div class="progress-bar" ${status === "unknown" ? "hidden" : ""}>
+            <div class="progress-bar"
+                 ${status === "unknown" ? "hidden" : ""}>
+
                 <div class="progress-fill"
                      style="width: ${percentage}%">
                 </div>
+
             </div>
 
             <p class="updated">${updateText}</p>
@@ -125,36 +174,41 @@ function createParkingCard(parking) {
 
         </article>
     `;
+
 }
 
 
-
-// 4. Display Parking
-
+// 6. DISPLAY PARKING LOCATIONS
 
 function displayParking(locations) {
 
     parkingList.innerHTML = "";
 
     locations.forEach(function (parking) {
+
         parkingList.innerHTML += createParkingCard(parking);
+
     });
 
     resultCount.textContent =
         `${locations.length} locations`;
 
     noResults.hidden = locations.length !== 0;
+
+    noResults.textContent =
+        "No parking locations match your search.";
+
 }
 
 
-
-// 5. Search and Filters
-
+// 7. SEARCH AND FILTERS
 
 function filterParking() {
 
     const search = searchInput.value.toLowerCase().trim();
+
     const selectedArea = areaFilter.value;
+
     const selectedStatus = statusFilter.value;
 
     const filteredLocations = parkingLocations.filter(
@@ -177,16 +231,16 @@ function filterParking() {
                 matchesArea &&
                 matchesStatus
             );
+
         }
     );
 
     displayParking(filteredLocations);
+
 }
 
 
-
-// 6. Event Listeners
-
+// 8. EVENT LISTENERS
 
 searchInput.addEventListener("input", filterParking);
 
@@ -195,11 +249,11 @@ areaFilter.addEventListener("change", filterParking);
 statusFilter.addEventListener("change", filterParking);
 
 
+// 9. INITIAL PAGE LOAD
 
-// 7. Initial Page Load
+loadParking();
 
 
-displayParking(parkingLocations);
+// 10. REFRESH PARKING DATA EVERY MINUTE
 
-// Refresh report ages and availability every minute.
-setInterval(filterParking, 60000);
+setInterval(loadParking, 60000);
