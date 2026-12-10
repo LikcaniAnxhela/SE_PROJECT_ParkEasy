@@ -5,7 +5,7 @@ import os
 import time
 
 FRONTEND_DIR = os.path.abspath(
-    os.path.join(os.path.dirname(__file__), "..", "ParkEasy-Project")
+    os.path.join(os.path.dirname(__file__), "..")
 )
 
 app = Flask(
