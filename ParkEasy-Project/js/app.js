@@ -1,6 +1,4 @@
 
-// PARKEASY - FRONTEND APPLICATION
-
 const parkingList = document.getElementById("parking-list");
 const searchInput = document.getElementById("search-input");
 const areaFilter = document.getElementById("area-filter");
@@ -8,20 +6,18 @@ const statusFilter = document.getElementById("status-filter");
 const resultCount = document.getElementById("result-count");
 const noResults = document.getElementById("no-results");
 
-// Keep all parking records in memory.
 let parkingLocations = [];
 let filteredLocations = [];
+let streetSearchResults = null;
+let streetSearchActive = false;
 
 const PAGE_SIZE = 24;
 let visibleCount = PAGE_SIZE;
 
-
-// Create the Load More button without changing index.html.
 const loadMoreButton = document.createElement("button");
 
 loadMoreButton.textContent = "Load more";
 loadMoreButton.type = "button";
-
 loadMoreButton.style.display = "none";
 loadMoreButton.style.margin = "25px auto 5px";
 loadMoreButton.style.padding = "12px 28px";
@@ -35,7 +31,6 @@ loadMoreButton.style.cursor = "pointer";
 parkingList.insertAdjacentElement("afterend", loadMoreButton);
 
 
-// Escape text before adding it to HTML.
 function escapeHTML(value) {
     return String(value ?? "").replace(/[&<>"']/g, function (character) {
         const entities = {
@@ -51,7 +46,6 @@ function escapeHTML(value) {
 }
 
 
-// Load parking data from the backend.
 async function loadParking() {
     try {
         resultCount.textContent = "Loading...";
@@ -69,7 +63,6 @@ async function loadParking() {
         }
 
         parkingLocations = data;
-
         filterParking();
 
     } catch (error) {
@@ -86,7 +79,6 @@ async function loadParking() {
 }
 
 
-// Check the age of an availability report.
 function getReportAge(parking) {
     if (
         parking.reportedAt === null ||
@@ -99,7 +91,6 @@ function getReportAge(parking) {
 }
 
 
-// Determine parking availability.
 function getStatus(parking) {
     const age = getReportAge(parking);
 
@@ -120,7 +111,6 @@ function getStatus(parking) {
 }
 
 
-// Create one parking card.
 function createParkingCard(parking) {
     const status = getStatus(parking);
     const age = getReportAge(parking);
@@ -168,6 +158,17 @@ function createParkingCard(parking) {
             ? "parking-card is-full"
             : "parking-card";
 
+    const distanceHTML =
+        Number.isFinite(Number(parking.distanceMeters))
+            ? `
+                <p class="card-location">
+                    ${Number(parking.distanceMeters) < 1000
+                        ? `${Math.round(Number(parking.distanceMeters))} m away`
+                        : `${Number(parking.distanceKm).toFixed(2)} km away`}
+                </p>
+              `
+            : "";
+
     return `
         <article class="${cardClass}">
 
@@ -183,6 +184,8 @@ function createParkingCard(parking) {
                         <p class="card-location">
                             ${escapeHTML(parking.area)}, Tirana
                         </p>
+
+                        ${distanceHTML}
                     </div>
 
                 </div>
@@ -244,23 +247,25 @@ function createParkingCard(parking) {
 }
 
 
-// Render only the currently visible cards.
 function displayParking() {
     const visibleLocations = filteredLocations.slice(0, visibleCount);
 
-    const cardsHTML = visibleLocations
+    parkingList.innerHTML = visibleLocations
         .map(createParkingCard)
         .join("");
-
-    parkingList.innerHTML = cardsHTML;
 
     resultCount.textContent =
         `${filteredLocations.length} locations`;
 
     noResults.hidden = filteredLocations.length !== 0;
 
-    noResults.textContent =
-        "No parking locations match your search.";
+    if (filteredLocations.length === 0 && streetSearchActive) {
+        noResults.textContent =
+            "No parking locations were found within 1.5 km of this street.";
+    } else {
+        noResults.textContent =
+            "No parking locations match your search.";
+    }
 
     if (visibleCount < filteredLocations.length) {
         loadMoreButton.style.display = "block";
@@ -275,17 +280,26 @@ function displayParking() {
 }
 
 
-// Filter all parking records.
 function filterParking() {
     const search = searchInput.value.toLowerCase().trim();
     const selectedArea = areaFilter.value;
     const selectedStatus = statusFilter.value;
 
-    filteredLocations = parkingLocations.filter(function (parking) {
+    let sourceLocations = streetSearchActive
+        ? streetSearchResults
+        : parkingLocations;
+
+    if (!Array.isArray(sourceLocations)) {
+        sourceLocations = [];
+    }
+
+    filteredLocations = sourceLocations.filter(function (parking) {
         const name = String(parking.name ?? "").toLowerCase();
         const area = String(parking.area ?? "").toLowerCase();
 
         const matchesSearch =
+            streetSearchActive ||
+            search === "" ||
             name.includes(search) ||
             area.includes(search);
 
@@ -304,32 +318,100 @@ function filterParking() {
         );
     });
 
-    // Start from the first page after every filter change.
     visibleCount = PAGE_SIZE;
-
     displayParking();
 }
 
 
-// Avoid rendering repeatedly while the user is typing.
-let searchTimeout;
+async function searchStreet() {
+    const query = searchInput.value.trim();
+
+    if (query.length < 3) {
+        noResults.hidden = false;
+        noResults.textContent =
+            "Please enter at least three characters for the street search.";
+        return;
+    }
+
+    streetSearchActive = false;
+    streetSearchResults = null;
+
+    resultCount.textContent = "Searching...";
+    parkingList.innerHTML = "";
+    loadMoreButton.style.display = "none";
+    noResults.hidden = false;
+    noResults.textContent =
+        `Searching for ${query} and nearby parking locations...`;
+
+    try {
+        const response = await fetch(
+            `/api/search?query=${encodeURIComponent(query)}`
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(
+                data.error || "Street search failed."
+            );
+        }
+
+        streetSearchResults = data.results;
+        streetSearchActive = true;
+
+        filterParking();
+
+        if (data.count > 0) {
+            noResults.hidden = true;
+
+            resultCount.textContent =
+                `${data.count} nearby locations`;
+
+            console.log(
+                "Matched street:",
+                data.matchedLocation
+            );
+        }
+
+    } catch (error) {
+        console.error("Street search error:", error);
+
+        streetSearchActive = false;
+        streetSearchResults = null;
+
+        parkingList.innerHTML = "";
+        loadMoreButton.style.display = "none";
+
+        resultCount.textContent = "Search failed";
+        noResults.hidden = false;
+        noResults.textContent = error.message;
+    }
+}
+
+
+searchInput.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+        event.preventDefault();
+        searchStreet();
+    }
+});
+
 
 searchInput.addEventListener("input", function () {
-    clearTimeout(searchTimeout);
-
-    searchTimeout = setTimeout(filterParking, 150);
+    streetSearchActive = false;
+    streetSearchResults = null;
+    filterParking();
 });
+
 
 areaFilter.addEventListener("change", filterParking);
 statusFilter.addEventListener("change", filterParking);
 
 
-// Display the next group of cards.
 loadMoreButton.addEventListener("click", function () {
     visibleCount += PAGE_SIZE;
     displayParking();
 });
 
 
-// Load data once when the page opens.
 loadParking();
