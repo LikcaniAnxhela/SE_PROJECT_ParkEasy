@@ -1,0 +1,3490 @@
+{
+  "relation/7498995": {
+    "street": "Rruga Danish Jukniu",
+    "streetDistanceMeters": 24.6
+  },
+  "relation/20247809": {
+    "street": "Rruga Gani Kryeziu",
+    "streetDistanceMeters": 12.5
+  },
+  "way/173566177": {
+    "street": "Rruga Jordan Misja",
+    "streetDistanceMeters": 40.1
+  },
+  "way/174188554": {
+    "street": "Rruga Jan Kukuzeli",
+    "streetDistanceMeters": 21.8
+  },
+  "way/218359324": {
+    "street": "Rruga Donika Kastrioti",
+    "streetDistanceMeters": 25.0
+  },
+  "way/245105822": {
+    "street": "Rruga Karl Gega",
+    "streetDistanceMeters": 17.7
+  },
+  "way/248355617": {
+    "street": "Rruga Dëshmorët e 4 Shkurtit",
+    "streetDistanceMeters": 30.5
+  },
+  "way/249185548": {
+    "street": "Bulevardi Dëshmorët e Kombit",
+    "streetDistanceMeters": 37.3
+  },
+  "way/249218098": {
+    "street": "Rruga e Xibrakëve",
+    "streetDistanceMeters": 24.5
+  },
+  "way/249218099": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 56.3
+  },
+  "way/278460533": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 47.7
+  },
+  "way/330732827": {
+    "street": "Rruga Brigada VIII",
+    "streetDistanceMeters": 41.6
+  },
+  "way/380236079": {
+    "street": "Rruga Vangjel Capo",
+    "streetDistanceMeters": 9.5
+  },
+  "way/405763977": {
+    "street": "Rruga Hajdar Hidi",
+    "streetDistanceMeters": 27.1
+  },
+  "way/405907457": {
+    "street": "Rruga Maliq Muço",
+    "streetDistanceMeters": 23.4
+  },
+  "way/419067435": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 13.1
+  },
+  "way/441358352": {
+    "street": "Rruga Brigada VIII",
+    "streetDistanceMeters": 34.4
+  },
+  "way/441358378": {
+    "street": "Rruga Ibrahim Rugova",
+    "streetDistanceMeters": 25.9
+  },
+  "way/454113433": {
+    "street": "Rruga Taulantnët",
+    "streetDistanceMeters": 33.7
+  },
+  "way/460065286": {
+    "street": "Rruga Jorgji Ziko",
+    "streetDistanceMeters": 30.0
+  },
+  "way/461541671": {
+    "street": "Rruga Teki Selenica",
+    "streetDistanceMeters": 14.1
+  },
+  "way/462413222": {
+    "street": "Rruga Muhamet Gjollesha",
+    "streetDistanceMeters": 20.9
+  },
+  "way/462618120": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092171": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092172": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092173": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092174": {
+    "street": "Rruga Hysen Xhanbeu",
+    "streetDistanceMeters": 39.6
+  },
+  "way/463092175": {
+    "street": "Rruga Hysen Xhanbeu",
+    "streetDistanceMeters": 46.2
+  },
+  "way/463092176": {
+    "street": "Rruga Hysen Xhanbeu",
+    "streetDistanceMeters": 60.9
+  },
+  "way/463092177": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092178": {
+    "street": "Rruga e Shkodrës",
+    "streetDistanceMeters": 42.2
+  },
+  "way/463092179": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092180": {
+    "street": "Rruga Hysen Xhanbeu",
+    "streetDistanceMeters": 52.1
+  },
+  "way/463092181": {
+    "street": "Rruga Hysen Xhanbeu",
+    "streetDistanceMeters": 61.7
+  },
+  "way/463092182": {
+    "street": "Rruga Hysen Xhanbeu",
+    "streetDistanceMeters": 75.1
+  },
+  "way/463092183": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092184": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/463092185": {
+    "street": "Rruga e Shkodrës",
+    "streetDistanceMeters": 54.4
+  },
+  "way/463092188": {
+    "street": "Rruga e Shkodrës",
+    "streetDistanceMeters": 25.6
+  },
+  "way/463092198": {
+    "street": "Rruga e Shkodrës",
+    "streetDistanceMeters": 39.8
+  },
+  "way/463111175": {
+    "street": "Rruga Marubi",
+    "streetDistanceMeters": 38.5
+  },
+  "way/463111176": {
+    "street": "Rruga Ibrahim Pashë Bushatlliu",
+    "streetDistanceMeters": 26.7
+  },
+  "way/464136402": {
+    "street": "Rruga Dine Hoxha",
+    "streetDistanceMeters": 27.9
+  },
+  "way/467590524": {
+    "street": "Rruga Hysen Loci",
+    "streetDistanceMeters": 29.1
+  },
+  "way/467596120": {
+    "street": "Rruga Ali Riza Kolonja",
+    "streetDistanceMeters": 19.0
+  },
+  "way/467765552": {
+    "street": "Rruga Bako Dervishaj",
+    "streetDistanceMeters": 19.0
+  },
+  "way/468451536": {
+    "street": "Rruga Tre Vëllezërit Kondi",
+    "streetDistanceMeters": 23.2
+  },
+  "way/469069071": {
+    "street": "Rruga Selim Brahja",
+    "streetDistanceMeters": 63.7
+  },
+  "way/469069084": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/469069086": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/469339406": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/470258642": {
+    "street": "Rruga Ismail Qemali",
+    "streetDistanceMeters": 20.7
+  },
+  "way/470276328": {
+    "street": "Rruga Ibrahim Rugova",
+    "streetDistanceMeters": 35.6
+  },
+  "way/470276363": {
+    "street": "Rruga Lekë Dukagjini",
+    "streetDistanceMeters": 23.5
+  },
+  "way/471096505": {
+    "street": "Sheshi Floran Kondi",
+    "streetDistanceMeters": 67.2
+  },
+  "way/472608895": {
+    "street": "Rruga Panorama",
+    "streetDistanceMeters": 23.4
+  },
+  "way/472895550": {
+    "street": "Rruga Emil Lëgrand",
+    "streetDistanceMeters": 13.5
+  },
+  "way/472948812": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 20.4
+  },
+  "way/472948819": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 20.1
+  },
+  "way/472948826": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 34.0
+  },
+  "way/472948831": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 47.9
+  },
+  "way/472948836": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 48.3
+  },
+  "way/472948842": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 34.3
+  },
+  "way/473761155": {
+    "street": "Rruga Anton Ashta",
+    "streetDistanceMeters": 48.8
+  },
+  "way/485105680": {
+    "street": "Rruga Ali Riza Kolonja",
+    "streetDistanceMeters": 9.7
+  },
+  "way/502837825": {
+    "street": "Sheshi Ferenc Nopçka",
+    "streetDistanceMeters": 2.1
+  },
+  "way/502838126": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/533163791": {
+    "street": "Rruga Grigor Heba",
+    "streetDistanceMeters": 5.3
+  },
+  "way/533163792": {
+    "street": "Rruga Grigor Heba",
+    "streetDistanceMeters": 2.6
+  },
+  "way/588948549": {
+    "street": "Rruga Isa Boletini",
+    "streetDistanceMeters": 32.3
+  },
+  "way/588949210": {
+    "street": "Rruga Zenel Baboçi",
+    "streetDistanceMeters": 38.3
+  },
+  "way/607768059": {
+    "street": "Rruga Haxhi Alia",
+    "streetDistanceMeters": 40.9
+  },
+  "way/622320941": {
+    "street": "Rruga Grigor Heba",
+    "streetDistanceMeters": 15.5
+  },
+  "way/622322153": {
+    "street": "Rruga Sulejman Delvina",
+    "streetDistanceMeters": 16.1
+  },
+  "way/622322155": {
+    "street": "Rruga Sulejman Delvina",
+    "streetDistanceMeters": 5.4
+  },
+  "way/622322156": {
+    "street": "Rruga Grigor Heba",
+    "streetDistanceMeters": 3.1
+  },
+  "way/622322157": {
+    "street": "Rruga Grigor Heba",
+    "streetDistanceMeters": 5.4
+  },
+  "way/623122828": {
+    "street": "Rruga Isa Boletini",
+    "streetDistanceMeters": 11.5
+  },
+  "way/639407977": {
+    "street": "Rruga Dëshmorët e 4 Shkurtit",
+    "streetDistanceMeters": 27.6
+  },
+  "way/655416657": {
+    "street": "Rruga Ndre Zadeja",
+    "streetDistanceMeters": 25.5
+  },
+  "way/655416664": {
+    "street": "Rruga Ndre Zadeja",
+    "streetDistanceMeters": 6.3
+  },
+  "way/655429158": {
+    "street": "Rruga Lekë Zaharia",
+    "streetDistanceMeters": 8.1
+  },
+  "way/655429160": {
+    "street": "Rruga Lekë Zaharia",
+    "streetDistanceMeters": 5.9
+  },
+  "way/655429165": {
+    "street": "Rruga Ndre Zadeja",
+    "streetDistanceMeters": 23.0
+  },
+  "way/659787270": {
+    "street": "Rruga Myhedin Llagami",
+    "streetDistanceMeters": 62.5
+  },
+  "way/659787291": {
+    "street": "Rruga Teodor Keko",
+    "streetDistanceMeters": 22.2
+  },
+  "way/659792488": {
+    "street": "Rruga e Kavajës",
+    "streetDistanceMeters": 66.9
+  },
+  "way/668351393": {
+    "street": "Rruga Islam Alla",
+    "streetDistanceMeters": 11.4
+  },
+  "way/668351394": {
+    "street": "Rruga Besim Imami",
+    "streetDistanceMeters": 5.2
+  },
+  "way/672397682": {
+    "street": "Rruga Robert Shvarc",
+    "streetDistanceMeters": 20.4
+  },
+  "way/672818541": {
+    "street": "Rruga Memo Bejko",
+    "streetDistanceMeters": 4.7
+  },
+  "way/673813141": {
+    "street": "Rruga Liman Kaba",
+    "streetDistanceMeters": 50.3
+  },
+  "way/673813145": {
+    "street": "Rruga Mehdi Frasheri",
+    "streetDistanceMeters": 44.3
+  },
+  "way/674437640": {
+    "street": "Rruga Beqir Rusi",
+    "streetDistanceMeters": 60.8
+  },
+  "way/675564386": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 39.9
+  },
+  "way/675564387": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 53.3
+  },
+  "way/682555952": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 23.6
+  },
+  "way/682795146": {
+    "street": "Rruga Qemal Stafa",
+    "streetDistanceMeters": 39.3
+  },
+  "way/682795179": {
+    "street": "Rruga Qemal Stafa",
+    "streetDistanceMeters": 25.4
+  },
+  "way/683262562": {
+    "street": "Rruga Ndriçim Sallaku",
+    "streetDistanceMeters": 13.1
+  },
+  "way/683367259": {
+    "street": "Rruga Alfred Uçi",
+    "streetDistanceMeters": 57.8
+  },
+  "way/712661136": {
+    "street": "Rruga Petro Marko",
+    "streetDistanceMeters": 35.5
+  },
+  "way/713038288": {
+    "street": "Rruga Anri Buazen",
+    "streetDistanceMeters": 54.9
+  },
+  "way/713038289": {
+    "street": "Rruga Besim Alla",
+    "streetDistanceMeters": 45.9
+  },
+  "way/713038290": {
+    "street": "Rruga Nr. 6",
+    "streetDistanceMeters": 29.7
+  },
+  "way/713038291": {
+    "street": "Rruga Besim Alla",
+    "streetDistanceMeters": 44.8
+  },
+  "way/713038293": {
+    "street": "Rruga Besim Alla",
+    "streetDistanceMeters": 26.1
+  },
+  "way/713038297": {
+    "street": "Rruga Jorgo Panajoti",
+    "streetDistanceMeters": 57.3
+  },
+  "way/715003975": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 28.6
+  },
+  "way/715003976": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 22.2
+  },
+  "way/725854359": {
+    "street": "Rruga Ali Shefqeti",
+    "streetDistanceMeters": 38.8
+  },
+  "way/733807423": {
+    "street": "Rruga Dr. Shefqet Ndroqi",
+    "streetDistanceMeters": 17.6
+  },
+  "way/733807425": {
+    "street": "Rruga Dr. Shefqet Ndroqi",
+    "streetDistanceMeters": 8.5
+  },
+  "way/733807446": {
+    "street": "Rruga Tre Vëllezërit Kondi",
+    "streetDistanceMeters": 66.7
+  },
+  "way/733807447": {
+    "street": "Rruga Xheladin Beqiri",
+    "streetDistanceMeters": 9.6
+  },
+  "way/733807455": {
+    "street": "Rruga Dr. Shefqet Ndroqi",
+    "streetDistanceMeters": 13.8
+  },
+  "way/735237547": {
+    "street": "Rruga Mustafa Kaçaçi",
+    "streetDistanceMeters": 12.6
+  },
+  "way/863173334": {
+    "street": "Rruga Petro Nini Luarasi",
+    "streetDistanceMeters": 18.8
+  },
+  "way/926019836": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1000054341": {
+    "street": "Rruga Bajram Alia",
+    "streetDistanceMeters": 7.7
+  },
+  "way/1055067751": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 35.0
+  },
+  "way/1097957028": {
+    "street": "Rruga Memo Bejko",
+    "streetDistanceMeters": 4.0
+  },
+  "way/1110313604": {
+    "street": "Rruga Liman Kaba",
+    "streetDistanceMeters": 47.7
+  },
+  "way/1110322423": {
+    "street": "Rruga Liman Kaba",
+    "streetDistanceMeters": 45.2
+  },
+  "way/1110322424": {
+    "street": "Rruga Liman Kaba",
+    "streetDistanceMeters": 68.3
+  },
+  "way/1110322425": {
+    "street": "Rruga Liman Kaba",
+    "streetDistanceMeters": 49.9
+  },
+  "way/1110322426": {
+    "street": "Rruga Liman Kaba",
+    "streetDistanceMeters": 24.1
+  },
+  "way/1111167992": {
+    "street": "Rruga Zonja Çurre",
+    "streetDistanceMeters": 10.4
+  },
+  "way/1115274425": {
+    "street": "Rruga Maksut Drasa",
+    "streetDistanceMeters": 18.7
+  },
+  "way/1132620793": {
+    "street": "Rruga Asim Vokshi",
+    "streetDistanceMeters": 29.2
+  },
+  "way/1132996662": {
+    "street": "Rruga Haxhi Hysen Dalliu",
+    "streetDistanceMeters": 33.3
+  },
+  "way/1167506878": {
+    "street": "Rruga Vangjel Noti",
+    "streetDistanceMeters": 59.5
+  },
+  "way/1168091462": {
+    "street": "Rruga Gjergj Legisi",
+    "streetDistanceMeters": 0.3
+  },
+  "way/1168091463": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 18.4
+  },
+  "way/1169419905": {
+    "street": "Rruga Faik Konica",
+    "streetDistanceMeters": 51.8
+  },
+  "way/1169425795": {
+    "street": "Rruga Memo Bejko",
+    "streetDistanceMeters": 13.2
+  },
+  "way/1169429587": {
+    "street": "Rruga Hiqmet Buzi",
+    "streetDistanceMeters": 27.4
+  },
+  "way/1169429596": {
+    "street": "Rruga Liqeni i Thatë",
+    "streetDistanceMeters": 17.8
+  },
+  "way/1169429602": {
+    "street": "Rruga Liqeni i Thatë",
+    "streetDistanceMeters": 11.0
+  },
+  "way/1169435966": {
+    "street": "Rruga Llazar Pulluqi",
+    "streetDistanceMeters": 15.4
+  },
+  "way/1170399859": {
+    "street": "Rruga Falcone - Borsellino",
+    "streetDistanceMeters": 18.5
+  },
+  "way/1173151727": {
+    "street": "Rruga Ibrahim Pashë Bushatlliu",
+    "streetDistanceMeters": 1.9
+  },
+  "way/1173649308": {
+    "street": "Rruga Pandi Dardha",
+    "streetDistanceMeters": 34.6
+  },
+  "way/1173651160": {
+    "street": "Rruga Lule Borë",
+    "streetDistanceMeters": 2.2
+  },
+  "way/1174102236": {
+    "street": "Rruga Skender Kosturi",
+    "streetDistanceMeters": 21.1
+  },
+  "way/1174102239": {
+    "street": "Skender Kosturi",
+    "streetDistanceMeters": 43.7
+  },
+  "way/1174102240": {
+    "street": "Skender Kosturi",
+    "streetDistanceMeters": 46.2
+  },
+  "way/1174627670": {
+    "street": "Bulevardi Nënë Tereza",
+    "streetDistanceMeters": 37.4
+  },
+  "way/1174630471": {
+    "street": "Rruga Dr. Lucë Agraja",
+    "streetDistanceMeters": 61.7
+  },
+  "way/1174630472": {
+    "street": "Rruga Taulantnët",
+    "streetDistanceMeters": 46.5
+  },
+  "way/1174887904": {
+    "street": "Rruga Falcone - Borsellino",
+    "streetDistanceMeters": 23.5
+  },
+  "way/1174887906": {
+    "street": "Rruga Andrea Kushi",
+    "streetDistanceMeters": 20.7
+  },
+  "way/1174888672": {
+    "street": "Rruga Bernard Bilota",
+    "streetDistanceMeters": 43.3
+  },
+  "way/1175428898": {
+    "street": "Rruga Ana Komnena",
+    "streetDistanceMeters": 53.0
+  },
+  "way/1175428900": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1175438268": {
+    "street": "Rruga Andrea Kushi",
+    "streetDistanceMeters": 17.1
+  },
+  "way/1175438269": {
+    "street": "Rruga Andrea Kushi",
+    "streetDistanceMeters": 30.3
+  },
+  "way/1175438272": {
+    "street": "Parku 1 Kilometer",
+    "streetDistanceMeters": 26.1
+  },
+  "way/1175440996": {
+    "street": "Rruga Jolanda Koçi",
+    "streetDistanceMeters": 16.7
+  },
+  "way/1175448197": {
+    "street": "Rruga Andrea Kushi",
+    "streetDistanceMeters": 31.6
+  },
+  "way/1175448198": {
+    "street": "Parku 1 Kilometer",
+    "streetDistanceMeters": 26.8
+  },
+  "way/1175448200": {
+    "street": "Rruga Falcone - Borsellino",
+    "streetDistanceMeters": 33.1
+  },
+  "way/1175458046": {
+    "street": "Rruga Myhedin Llagami",
+    "streetDistanceMeters": 43.1
+  },
+  "way/1175459395": {
+    "street": "Rruga Sali Butka",
+    "streetDistanceMeters": 21.2
+  },
+  "way/1175767085": {
+    "street": "Rruga Xhavid Gjata",
+    "streetDistanceMeters": 12.0
+  },
+  "way/1175769692": {
+    "street": "Rruga Leonard Frroku",
+    "streetDistanceMeters": 34.0
+  },
+  "way/1175774425": {
+    "street": "Rruga Skënder Shtylla",
+    "streetDistanceMeters": 24.8
+  },
+  "way/1177342720": {
+    "street": "Rruga Gjin Bue Shpata",
+    "streetDistanceMeters": 19.4
+  },
+  "way/1177342724": {
+    "street": "Rruga Gjin Bue Shpata",
+    "streetDistanceMeters": 35.8
+  },
+  "way/1177393211": {
+    "street": "Rruga Fitnet Vaqari",
+    "streetDistanceMeters": 4.5
+  },
+  "way/1177971468": {
+    "street": "Rruga Reshit Petrela",
+    "streetDistanceMeters": 6.2
+  },
+  "way/1177973346": {
+    "street": "Rruga Hafëz Ibrahim Dalliu",
+    "streetDistanceMeters": 15.6
+  },
+  "way/1177973352": {
+    "street": "Rruga Hamit Mëzezi",
+    "streetDistanceMeters": 15.7
+  },
+  "way/1178207346": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 42.6
+  },
+  "way/1178208839": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1178208840": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1178208841": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1178208843": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 64.0
+  },
+  "way/1179801996": {
+    "street": "Rruga Isuf Elezi",
+    "streetDistanceMeters": 6.5
+  },
+  "way/1180467052": {
+    "street": "Rruga Myhedin Llagami",
+    "streetDistanceMeters": 57.9
+  },
+  "way/1180467055": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1180789908": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 33.6
+  },
+  "way/1181854364": {
+    "street": "Rruga Marubi",
+    "streetDistanceMeters": 73.7
+  },
+  "way/1182138279": {
+    "street": "Rruga Sheh Rexhep Kubati",
+    "streetDistanceMeters": 33.2
+  },
+  "way/1182616099": {
+    "street": "Rruga Ibrahim Tukiqi",
+    "streetDistanceMeters": 30.6
+  },
+  "way/1182616103": {
+    "street": "Rruga Mihal Duri",
+    "streetDistanceMeters": 30.6
+  },
+  "way/1183789003": {
+    "street": "Rruga Aleks Buda",
+    "streetDistanceMeters": 28.7
+  },
+  "way/1183789017": {
+    "street": "Unaza e Madhe e Tiranës",
+    "streetDistanceMeters": 29.4
+  },
+  "way/1183791720": {
+    "street": "Rruga Irfan Tomini",
+    "streetDistanceMeters": 17.2
+  },
+  "way/1183791738": {
+    "street": "Rruga Pandeli Cale",
+    "streetDistanceMeters": 20.2
+  },
+  "way/1184099958": {
+    "street": "Rruga Tish Dahia",
+    "streetDistanceMeters": 25.0
+  },
+  "way/1184310857": {
+    "street": "Rruga Isuf Elezi",
+    "streetDistanceMeters": 18.2
+  },
+  "way/1184329445": {
+    "street": "Rruga Kristo Floqi",
+    "streetDistanceMeters": 36.8
+  },
+  "way/1184338117": {
+    "street": "Rruga Irfan Tomini",
+    "streetDistanceMeters": 15.4
+  },
+  "way/1184338122": {
+    "street": "Rruga Irfan Tomini",
+    "streetDistanceMeters": 52.3
+  },
+  "way/1184338126": {
+    "street": "Rruga Fadil Bodinaku",
+    "streetDistanceMeters": 44.9
+  },
+  "way/1184339847": {
+    "street": "Rruga Irfan Tomini",
+    "streetDistanceMeters": 31.0
+  },
+  "way/1184915971": {
+    "street": "Rruga Eshref Frashëri",
+    "streetDistanceMeters": 50.2
+  },
+  "way/1184915972": {
+    "street": "Rruga Don Bosko",
+    "streetDistanceMeters": 57.0
+  },
+  "way/1185183935": {
+    "street": "Rruga Asllan Shahini",
+    "streetDistanceMeters": 26.3
+  },
+  "way/1185183945": {
+    "street": "Rruga Maksut Drasa",
+    "streetDistanceMeters": 5.8
+  },
+  "way/1185185132": {
+    "street": "Rruga Ali Progri",
+    "streetDistanceMeters": 7.5
+  },
+  "way/1185185133": {
+    "street": "Rruga Muzaket",
+    "streetDistanceMeters": 42.4
+  },
+  "way/1185185138": {
+    "street": "Rruga Muzaket",
+    "streetDistanceMeters": 59.6
+  },
+  "way/1185331611": {
+    "street": "Rruga Vëllezërit Manastirli",
+    "streetDistanceMeters": 0.9
+  },
+  "way/1185339528": {
+    "street": "Rruga Janos Hunyadi",
+    "streetDistanceMeters": 24.5
+  },
+  "way/1185339533": {
+    "street": "Rruga Marko Boçari",
+    "streetDistanceMeters": 25.5
+  },
+  "way/1185407883": {
+    "street": "Rruga Bilal Xhaferri",
+    "streetDistanceMeters": 4.6
+  },
+  "way/1192519212": {
+    "street": "Rruga Petrit Kokalari",
+    "streetDistanceMeters": 28.4
+  },
+  "way/1192751143": {
+    "street": "Rruga Shefqet Musaraj",
+    "streetDistanceMeters": 15.0
+  },
+  "way/1192751144": {
+    "street": "Rruga Shefqet Musaraj",
+    "streetDistanceMeters": 9.7
+  },
+  "way/1192755764": {
+    "street": "Rruga Shefqet Musaraj",
+    "streetDistanceMeters": 3.2
+  },
+  "way/1192755765": {
+    "street": "Rruga Shefqet Musaraj",
+    "streetDistanceMeters": 2.7
+  },
+  "way/1192763999": {
+    "street": "Rruga Muhamet Gjollesha",
+    "streetDistanceMeters": 8.0
+  },
+  "way/1192768061": {
+    "street": "Rruga e Kavajës",
+    "streetDistanceMeters": 6.1
+  },
+  "way/1193035938": {
+    "street": "Rruga Hamid Shijaku",
+    "streetDistanceMeters": 38.2
+  },
+  "way/1193038786": {
+    "street": "Rruga Naim Frashëri",
+    "streetDistanceMeters": 3.9
+  },
+  "way/1193229312": {
+    "street": "Rruga Sulejman Pitarka",
+    "streetDistanceMeters": 14.8
+  },
+  "way/1193235911": {
+    "street": "Rruga Frederik Shiroka",
+    "streetDistanceMeters": 4.6
+  },
+  "way/1193242236": {
+    "street": "Rruga Mihal Ciko",
+    "streetDistanceMeters": 2.5
+  },
+  "way/1193246452": {
+    "street": "Rruga e Kavajës",
+    "streetDistanceMeters": 23.5
+  },
+  "way/1194324582": {
+    "street": "Rruga e Kavajës",
+    "streetDistanceMeters": 0.4
+  },
+  "way/1194324585": {
+    "street": "Rruga e Kavajës",
+    "streetDistanceMeters": 0.2
+  },
+  "way/1195138303": {
+    "street": "Rruga Nikolla Lena",
+    "streetDistanceMeters": 10.8
+  },
+  "way/1195141491": {
+    "street": "Rruga Vangjush Furxhi",
+    "streetDistanceMeters": 3.3
+  },
+  "way/1195219037": {
+    "street": "Rruga Himë Kolli",
+    "streetDistanceMeters": 16.3
+  },
+  "way/1196924866": {
+    "street": "Rruga Emin Duraku",
+    "streetDistanceMeters": 17.7
+  },
+  "way/1196925980": {
+    "street": "Rruga Vangjush Furxhi",
+    "streetDistanceMeters": 3.0
+  },
+  "way/1196925981": {
+    "street": "Rruga Myslym Shyri",
+    "streetDistanceMeters": 30.1
+  },
+  "way/1196925982": {
+    "street": "Rruga Vangjush Furxhi",
+    "streetDistanceMeters": 44.2
+  },
+  "way/1196925983": {
+    "street": "Rruga Vangjush Furxhi",
+    "streetDistanceMeters": 46.2
+  },
+  "way/1196925985": {
+    "street": "Rruga Vangjush Furxhi",
+    "streetDistanceMeters": 31.2
+  },
+  "way/1196925991": {
+    "street": "Rruga Sami Frashëri",
+    "streetDistanceMeters": 1.2
+  },
+  "way/1197118260": {
+    "street": "Rruga Sali Butka",
+    "streetDistanceMeters": 73.2
+  },
+  "way/1198154334": {
+    "street": "Bulevardi Zogu i Parë",
+    "streetDistanceMeters": 35.9
+  },
+  "way/1198507995": {
+    "street": "Bulevardi Gjergj Fishta",
+    "streetDistanceMeters": 0.3
+  },
+  "way/1198507996": {
+    "street": "Bulevardi Gjergj Fishta",
+    "streetDistanceMeters": 0.9
+  },
+  "way/1198508006": {
+    "street": "Bulevardi Gjergj Fishta",
+    "streetDistanceMeters": 0.0
+  },
+  "way/1198510280": {
+    "street": "Rruga Alqi Boshnjaku",
+    "streetDistanceMeters": 17.3
+  },
+  "way/1198510281": {
+    "street": "Rruga Alqi Boshnjaku",
+    "streetDistanceMeters": 9.9
+  },
+  "way/1198517327": {
+    "street": "Rruga Andon Zako Çajupi",
+    "streetDistanceMeters": 28.0
+  },
+  "way/1198742227": {
+    "street": "Bulevardi Gjergj Fishta",
+    "streetDistanceMeters": 42.0
+  },
+  "way/1198742228": {
+    "street": "Bulevardi Bajram Curri",
+    "streetDistanceMeters": 27.7
+  },
+  "way/1198754848": {
+    "street": "Rruga 24",
+    "streetDistanceMeters": 11.0
+  },
+  "way/1198820159": {
+    "street": "Rruga Petrela",
+    "streetDistanceMeters": 14.1
+  },
+  "way/1198821116": {
+    "street": "Rruga e Barrikadave",
+    "streetDistanceMeters": 17.4
+  },
+  "way/1199300867": {
+    "street": "Rruga Brigada VIII",
+    "streetDistanceMeters": 23.6
+  },
+  "way/1201033477": {
+    "street": "Rruga Shefqet Musaraj",
+    "streetDistanceMeters": 5.5
+  },
+  "way/1201036588": {
+    "street": "Rruga Hiqmet Delvina",
+    "streetDistanceMeters": 1.4
+  },
+  "way/1201039777": {
+    "street": "Rruga Jusuf Vrioni",
+    "streetDistanceMeters": 18.4
+  },
+  "way/1201041577": {
+    "street": "Rruga Viktor Eftimiu",
+    "streetDistanceMeters": 13.0
+  },
+  "way/1201041584": {
+    "street": "Rruga Viktor Eftimiu",
+    "streetDistanceMeters": 2.7
+  },
+  "way/1201195079": {
+    "street": "Rruga Kostandin Kristoforidhi",
+    "streetDistanceMeters": 36.9
+  },
+  "way/1201198781": {
+    "street": "Sheshi Frederik Shopen",
+    "streetDistanceMeters": 28.2
+  },
+  "way/1201209450": {
+    "street": "Rruga Anton Ashta",
+    "streetDistanceMeters": 17.9
+  },
+  "way/1201213396": {
+    "street": "Rruga Mehdi Frasheri",
+    "streetDistanceMeters": 23.4
+  },
+  "way/1201414709": {
+    "street": "Rruga Dhimitër Shuteriqi",
+    "streetDistanceMeters": 9.5
+  },
+  "way/1201414717": {
+    "street": "Rruga Medar Shtylla",
+    "streetDistanceMeters": 15.5
+  },
+  "way/1201414721": {
+    "street": "Rruga Medar Shtylla",
+    "streetDistanceMeters": 1.6
+  },
+  "way/1201414725": {
+    "street": "Rruga Medar Shtylla",
+    "streetDistanceMeters": 12.4
+  },
+  "way/1201414727": {
+    "street": "Rruga Medar Shtylla",
+    "streetDistanceMeters": 12.3
+  },
+  "way/1201558914": {
+    "street": "Rruga Nikolla Jorga",
+    "streetDistanceMeters": 4.1
+  },
+  "way/1201564811": {
+    "street": "Rruga Pjetër Bogdani",
+    "streetDistanceMeters": 16.6
+  },
+  "way/1201795154": {
+    "street": "Rruga Pjetër Bogdani",
+    "streetDistanceMeters": 34.6
+  },
+  "way/1201803590": {
+    "street": "Rruga Bilal Golemi",
+    "streetDistanceMeters": 32.6
+  },
+  "way/1202389650": {
+    "street": "Rruga e Kosovareve",
+    "streetDistanceMeters": 17.0
+  },
+  "way/1202404712": {
+    "street": "Rruga e Kosovareve",
+    "streetDistanceMeters": 16.9
+  },
+  "way/1202408577": {
+    "street": "Rruga Liman Kaba",
+    "streetDistanceMeters": 41.1
+  },
+  "way/1202408578": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1202968291": {
+    "street": "Rruga Osman Myderrizi",
+    "streetDistanceMeters": 23.0
+  },
+  "way/1202968294": {
+    "street": "Rruga Medar Shtylla",
+    "streetDistanceMeters": 25.5
+  },
+  "way/1203518160": {
+    "street": "Rruga Fiqiri Basha",
+    "streetDistanceMeters": 12.3
+  },
+  "way/1203545230": {
+    "street": "Rruga Don Bosko",
+    "streetDistanceMeters": 24.3
+  },
+  "way/1203629492": {
+    "street": "Rruga Hasan Ceka",
+    "streetDistanceMeters": 23.6
+  },
+  "way/1204032572": {
+    "street": "Rruga Zef Jubani",
+    "streetDistanceMeters": 26.0
+  },
+  "way/1204514069": {
+    "street": "Rruga Osman Myderrizi",
+    "streetDistanceMeters": 5.4
+  },
+  "way/1204514072": {
+    "street": "Rruga Osman Myderrizi",
+    "streetDistanceMeters": 16.3
+  },
+  "way/1204539261": {
+    "street": "Rruga Grigor Heba",
+    "streetDistanceMeters": 28.5
+  },
+  "way/1204546505": {
+    "street": "Rruga Ibrahim Rugova",
+    "streetDistanceMeters": 34.4
+  },
+  "way/1204559249": {
+    "street": "Rruga Vaso Pasha",
+    "streetDistanceMeters": 36.8
+  },
+  "way/1204560463": {
+    "street": "Rruga Nikolla Tupe",
+    "streetDistanceMeters": 34.6
+  },
+  "way/1205054342": {
+    "street": "Rruga Adem Jashari",
+    "streetDistanceMeters": 22.7
+  },
+  "way/1205066989": {
+    "street": "Rruga Lidhja e Prizrenit",
+    "streetDistanceMeters": 18.3
+  },
+  "way/1205073238": {
+    "street": "Rruga Sami Frashëri",
+    "streetDistanceMeters": 26.9
+  },
+  "way/1205592574": {
+    "street": "Rruga Abdyl Frashëri",
+    "streetDistanceMeters": 35.8
+  },
+  "way/1205612062": {
+    "street": "Rruga Janos Hunyadi",
+    "streetDistanceMeters": 31.4
+  },
+  "way/1205612070": {
+    "street": "Rruga Abdyl Frashëri",
+    "streetDistanceMeters": 37.7
+  },
+  "way/1206286427": {
+    "street": "Rruga Dritan Mezini",
+    "streetDistanceMeters": 33.6
+  },
+  "way/1206722472": {
+    "street": "Rruga e Durrësit",
+    "streetDistanceMeters": 21.9
+  },
+  "way/1206732214": {
+    "street": "Rruga Donika Kastrioti",
+    "streetDistanceMeters": 15.3
+  },
+  "way/1206748633": {
+    "street": "Rruga Myrtezim Këlliçi",
+    "streetDistanceMeters": 1.5
+  },
+  "way/1207880561": {
+    "street": "Rruga Fadil Bodinaku",
+    "streetDistanceMeters": 17.0
+  },
+  "way/1207885950": {
+    "street": "Rruga Bedri Karapici",
+    "streetDistanceMeters": 15.8
+  },
+  "way/1207885953": {
+    "street": "Rruga Bedri Karapici",
+    "streetDistanceMeters": 14.9
+  },
+  "way/1208170407": {
+    "street": "Rruga Asllan Shahini",
+    "streetDistanceMeters": 9.6
+  },
+  "way/1208173061": {
+    "street": "Rruga Foto Janku",
+    "streetDistanceMeters": 12.9
+  },
+  "way/1208396810": {
+    "street": "Rruga Fadil Rada",
+    "streetDistanceMeters": 10.4
+  },
+  "way/1208605213": {
+    "street": "Rruga Agim Quarri",
+    "streetDistanceMeters": 8.6
+  },
+  "way/1208920814": {
+    "street": "Rruga Memo Meto",
+    "streetDistanceMeters": 8.5
+  },
+  "way/1215876971": {
+    "street": "Rruga Petro Marko",
+    "streetDistanceMeters": 30.8
+  },
+  "way/1215876986": {
+    "street": "Rruga Kongresi i Tiranës",
+    "streetDistanceMeters": 16.3
+  },
+  "way/1215878229": {
+    "street": "Rruga Kongresi i Tiranës",
+    "streetDistanceMeters": 11.8
+  },
+  "way/1219100523": {
+    "street": "Rruga 5 Maji",
+    "streetDistanceMeters": 16.4
+  },
+  "way/1222370713": {
+    "street": "Rruga Osman Çali",
+    "streetDistanceMeters": 18.8
+  },
+  "way/1222372450": {
+    "street": "Rruga Ali Progri",
+    "streetDistanceMeters": 12.4
+  },
+  "way/1222375131": {
+    "street": "Rruga Jordan Misja",
+    "streetDistanceMeters": 30.0
+  },
+  "way/1222375144": {
+    "street": "Rruga Begeja",
+    "streetDistanceMeters": 22.6
+  },
+  "way/1222718902": {
+    "street": "Rruga Ibrahim Ndroqi",
+    "streetDistanceMeters": 24.1
+  },
+  "way/1222799577": {
+    "street": "Rruga Haxhi Hysen Dalliu",
+    "streetDistanceMeters": 17.8
+  },
+  "way/1222810316": {
+    "street": "Rruga Hamid Shijaku",
+    "streetDistanceMeters": 15.0
+  },
+  "way/1222810322": {
+    "street": "Rruga Ferit Stërmasi",
+    "streetDistanceMeters": 6.2
+  },
+  "way/1222810324": {
+    "street": "Rruga Ferit Stërmasi",
+    "streetDistanceMeters": 11.8
+  },
+  "way/1222816991": {
+    "street": "Rruga Siri Kodra",
+    "streetDistanceMeters": 24.1
+  },
+  "way/1222820453": {
+    "street": "Rruga Siri Kodra",
+    "streetDistanceMeters": 14.7
+  },
+  "way/1224669912": {
+    "street": "Unaza e Madhe e Tiranës",
+    "streetDistanceMeters": 51.1
+  },
+  "way/1225087947": {
+    "street": "Rruga Vexhi Buharaja",
+    "streetDistanceMeters": 7.9
+  },
+  "way/1225091635": {
+    "street": "Rruga Mustafa Greblleshi",
+    "streetDistanceMeters": 16.8
+  },
+  "way/1225091645": {
+    "street": "Rruga Rifat Bodinaku",
+    "streetDistanceMeters": 37.6
+  },
+  "way/1225094597": {
+    "street": "Rruga Vexhi Buharaja",
+    "streetDistanceMeters": 52.6
+  },
+  "way/1225094602": {
+    "street": "Bulevardi Zhan d'Ark",
+    "streetDistanceMeters": 43.1
+  },
+  "way/1225094613": {
+    "street": "Rruga Spiro Bellkameni",
+    "streetDistanceMeters": 27.3
+  },
+  "way/1227156382": {
+    "street": "Rruga Maliq Muço",
+    "streetDistanceMeters": 12.1
+  },
+  "way/1227157784": {
+    "street": "Rruga Luigj Gurakuqi",
+    "streetDistanceMeters": 73.0
+  },
+  "way/1227256605": {
+    "street": "Rruga Panorama",
+    "streetDistanceMeters": 64.3
+  },
+  "way/1227684222": {
+    "street": "Rruga Siri Kodra",
+    "streetDistanceMeters": 37.0
+  },
+  "way/1227689592": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 7.1
+  },
+  "way/1227869696": {
+    "street": "Rruga Petro Nini Luarasi",
+    "streetDistanceMeters": 36.9
+  },
+  "way/1230008830": {
+    "street": "Rruga Ali Jegeni",
+    "streetDistanceMeters": 33.5
+  },
+  "way/1231571049": {
+    "street": "Rruga Pirro Goda",
+    "streetDistanceMeters": 13.9
+  },
+  "way/1231574205": {
+    "street": "Rruga Pirro Goda",
+    "streetDistanceMeters": 18.0
+  },
+  "way/1232186749": {
+    "street": "Rruga Andrea Saatci",
+    "streetDistanceMeters": 47.9
+  },
+  "way/1232186751": {
+    "street": "Rruga Andrea Saatci",
+    "streetDistanceMeters": 20.1
+  },
+  "way/1232189942": {
+    "street": "Rruga Babë Rexha",
+    "streetDistanceMeters": 33.3
+  },
+  "way/1232189943": {
+    "street": "Rruga Babë Rexha",
+    "streetDistanceMeters": 56.2
+  },
+  "way/1232189944": {
+    "street": "Rruga Ndre Mjeda",
+    "streetDistanceMeters": 38.4
+  },
+  "way/1232223038": {
+    "street": "Rruga Ali Jegeni",
+    "streetDistanceMeters": 17.6
+  },
+  "way/1232243105": {
+    "street": "Rruga Andrea Kushi",
+    "streetDistanceMeters": 27.9
+  },
+  "way/1232250169": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 18.0
+  },
+  "way/1232250170": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 18.0
+  },
+  "way/1232513184": {
+    "street": "Rruga Kongresi i Lushnjës",
+    "streetDistanceMeters": 42.9
+  },
+  "way/1232992060": {
+    "street": "Rruga Hoxha Tahsin",
+    "streetDistanceMeters": 27.0
+  },
+  "way/1232994923": {
+    "street": "Rruga Ludovik Shllaku",
+    "streetDistanceMeters": 21.3
+  },
+  "way/1239512826": {
+    "street": "Rruga Anri Buazen",
+    "streetDistanceMeters": 13.1
+  },
+  "way/1242334934": {
+    "street": "Rruga Ferit Xhajko",
+    "streetDistanceMeters": 33.9
+  },
+  "way/1243557314": {
+    "street": "Rruga Omer Nishani",
+    "streetDistanceMeters": 35.8
+  },
+  "way/1243571799": {
+    "street": "Rruga Ibrahim Kazazi",
+    "streetDistanceMeters": 17.3
+  },
+  "way/1244152107": {
+    "street": "Rruga Vladimir Dervishi",
+    "streetDistanceMeters": 29.5
+  },
+  "way/1244160471": {
+    "street": "Rruga Vladimir Dervishi",
+    "streetDistanceMeters": 11.3
+  },
+  "way/1244163059": {
+    "street": "Bulevardi Bajram Curri",
+    "streetDistanceMeters": 38.8
+  },
+  "way/1244163062": {
+    "street": "Rruga Asdreni",
+    "streetDistanceMeters": 31.3
+  },
+  "way/1244233928": {
+    "street": "Rruga Dum Alla",
+    "streetDistanceMeters": 8.9
+  },
+  "way/1244235557": {
+    "street": "Bulevardi Zhan d'Ark",
+    "streetDistanceMeters": 19.6
+  },
+  "way/1246209295": {
+    "street": "Rruga Gjergj Legisi",
+    "streetDistanceMeters": 24.6
+  },
+  "way/1251758027": {
+    "street": "Rruga Ibrahim Pashë Bushatlliu",
+    "streetDistanceMeters": 16.9
+  },
+  "way/1255340858": {
+    "street": "Rruga Qemal Stafa",
+    "streetDistanceMeters": 7.5
+  },
+  "way/1255352920": {
+    "street": "Rruga Xhanfize Keko",
+    "streetDistanceMeters": 55.9
+  },
+  "way/1256155645": {
+    "street": "Rruga Kujtim Laro",
+    "streetDistanceMeters": 29.2
+  },
+  "way/1256318425": {
+    "street": "Bulevardi Zhan d'Ark",
+    "streetDistanceMeters": 47.7
+  },
+  "way/1256330703": {
+    "street": "Rruga Shemsi Haka",
+    "streetDistanceMeters": 50.7
+  },
+  "way/1259788789": {
+    "street": "Rruga Ali Jegeni",
+    "streetDistanceMeters": 20.7
+  },
+  "way/1259797291": {
+    "street": "Rruga Mice Veshi",
+    "streetDistanceMeters": 11.1
+  },
+  "way/1263939048": {
+    "street": "Rruga Veteranët",
+    "streetDistanceMeters": 1.0
+  },
+  "way/1265015313": {
+    "street": "Rruga Dervish Hekali",
+    "streetDistanceMeters": 31.9
+  },
+  "way/1265020522": {
+    "street": "Rruga Bardhyl",
+    "streetDistanceMeters": 34.0
+  },
+  "way/1265398032": {
+    "street": "Rruga Hamdi Sulçebe",
+    "streetDistanceMeters": 0.5
+  },
+  "way/1265398038": {
+    "street": "Rruga Besim Fagu",
+    "streetDistanceMeters": 18.8
+  },
+  "way/1265498771": {
+    "street": "Rruga 5 Maji",
+    "streetDistanceMeters": 29.3
+  },
+  "way/1267230403": {
+    "street": "Rruga Shyqyri Ishmi",
+    "streetDistanceMeters": 40.7
+  },
+  "way/1267683537": {
+    "street": "Rruga Taulantia",
+    "streetDistanceMeters": 34.2
+  },
+  "way/1267688582": {
+    "street": "Rruga Kolë Popa",
+    "streetDistanceMeters": 12.4
+  },
+  "way/1267688587": {
+    "street": "Rruga Petro Nini Luarasi",
+    "streetDistanceMeters": 13.7
+  },
+  "way/1267692994": {
+    "street": "Rruga Kont Leopold Bertold",
+    "streetDistanceMeters": 15.2
+  },
+  "way/1267738467": {
+    "street": "Rruga Ali Demi",
+    "streetDistanceMeters": 14.1
+  },
+  "way/1268248837": {
+    "street": "Rruga Xhemal Ali Pazari",
+    "streetDistanceMeters": 29.9
+  },
+  "way/1268248839": {
+    "street": "Rruga Thoma Koxhaj",
+    "streetDistanceMeters": 31.1
+  },
+  "way/1268854074": {
+    "street": "Rruga Skënderbej",
+    "streetDistanceMeters": 19.1
+  },
+  "way/1269139441": {
+    "street": "Rruga Emin Harizaj",
+    "streetDistanceMeters": 22.6
+  },
+  "way/1269168935": {
+    "street": "Rruga Astrit Balluku",
+    "streetDistanceMeters": 13.5
+  },
+  "way/1270190306": {
+    "street": "Rruga Jan Kukuzeli",
+    "streetDistanceMeters": 6.6
+  },
+  "way/1270190309": {
+    "street": "Rruga Xhavit Shyqyri Demneri",
+    "streetDistanceMeters": 30.2
+  },
+  "way/1273919766": {
+    "street": "Rruga Robert Shvarc",
+    "streetDistanceMeters": 11.7
+  },
+  "way/1274509378": {
+    "street": "Rruga Fabrika e Qelqit",
+    "streetDistanceMeters": 73.6
+  },
+  "way/1275869788": {
+    "street": "Rruga Shyqyri Peza",
+    "streetDistanceMeters": 6.1
+  },
+  "way/1275869789": {
+    "street": "Rruga Shyqyri Peza",
+    "streetDistanceMeters": 4.1
+  },
+  "way/1275878022": {
+    "street": "Rruga Vangjel Capo",
+    "streetDistanceMeters": 11.3
+  },
+  "way/1275878025": {
+    "street": "Rruga Vangjel Capo",
+    "streetDistanceMeters": 6.7
+  },
+  "way/1279210727": {
+    "street": "Rruga Sotir Kolea",
+    "streetDistanceMeters": 38.7
+  },
+  "way/1279210731": {
+    "street": "Rruga Hysen Çino",
+    "streetDistanceMeters": 27.8
+  },
+  "way/1279212888": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 39.4
+  },
+  "way/1283597156": {
+    "street": "Rruga Bardhyl",
+    "streetDistanceMeters": 68.0
+  },
+  "way/1285795882": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 49.6
+  },
+  "way/1285989348": {
+    "street": "Rruga Ibrahim Tukiqi",
+    "streetDistanceMeters": 10.9
+  },
+  "way/1287841707": {
+    "street": "Rruga Beqir Rusi",
+    "streetDistanceMeters": 56.2
+  },
+  "way/1288087245": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 37.0
+  },
+  "way/1288091950": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 40.4
+  },
+  "way/1288969988": {
+    "street": "Rruga Taulantnët",
+    "streetDistanceMeters": 46.0
+  },
+  "way/1289748237": {
+    "street": "Rruga Spiro Çipi",
+    "streetDistanceMeters": 12.4
+  },
+  "way/1289751760": {
+    "street": "Rruga Hysen Xhura",
+    "streetDistanceMeters": 54.6
+  },
+  "way/1290544591": {
+    "street": "Rruga Osmëve",
+    "streetDistanceMeters": 15.2
+  },
+  "way/1290787460": {
+    "street": "Rruga Hajredin Kumbaro",
+    "streetDistanceMeters": 19.0
+  },
+  "way/1290802131": {
+    "street": "Rruga Gjeneral Nichols",
+    "streetDistanceMeters": 34.4
+  },
+  "way/1290802132": {
+    "street": "Rruga Gjeneral Nichols",
+    "streetDistanceMeters": 17.9
+  },
+  "way/1291902402": {
+    "street": "Rruga Zef Kolombi",
+    "streetDistanceMeters": 31.8
+  },
+  "way/1291916123": {
+    "street": "Rruga Agim Prodani",
+    "streetDistanceMeters": 26.1
+  },
+  "way/1292405140": {
+    "street": "Rruga Gazmend Zajmi",
+    "streetDistanceMeters": 8.8
+  },
+  "way/1294718089": {
+    "street": "Rruga Jan Kukuzeli",
+    "streetDistanceMeters": 33.3
+  },
+  "way/1300714448": {
+    "street": "Rruga Memo Bejko",
+    "streetDistanceMeters": 32.8
+  },
+  "way/1300719028": {
+    "street": "Cyclepath \"Grand Park of Tirana\"",
+    "streetDistanceMeters": 27.3
+  },
+  "way/1301086822": {
+    "street": "Rruga Hamdi Cullhaj",
+    "streetDistanceMeters": 59.2
+  },
+  "way/1301205843": {
+    "street": "Rruga Aleksandër Moisiu",
+    "streetDistanceMeters": 15.4
+  },
+  "way/1301205849": {
+    "street": "Rruga Myslym Keta",
+    "streetDistanceMeters": 9.4
+  },
+  "way/1301370463": {
+    "street": "Rruga Konferenca e Pezës",
+    "streetDistanceMeters": 34.8
+  },
+  "way/1301601131": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 33.7
+  },
+  "way/1302608927": {
+    "street": "Rruga Herman Gmeiner",
+    "streetDistanceMeters": 64.3
+  },
+  "way/1302674033": {
+    "street": "Bulevardi Gjergj Fishta",
+    "streetDistanceMeters": 49.2
+  },
+  "way/1302767970": {
+    "street": "Rruga Llazi Miho",
+    "streetDistanceMeters": 19.6
+  },
+  "way/1302781022": {
+    "street": "Rruga Llazi Miho",
+    "streetDistanceMeters": 10.8
+  },
+  "way/1303162439": {
+    "street": "Rruga e Kavajës",
+    "streetDistanceMeters": 35.1
+  },
+  "way/1303169294": {
+    "street": "Rruga Pjetër Budi",
+    "streetDistanceMeters": 52.4
+  },
+  "way/1303575833": {
+    "street": "Rruga Xhavit Shyqyri Demneri",
+    "streetDistanceMeters": 34.8
+  },
+  "way/1303586014": {
+    "street": "Rruga Ali Visha",
+    "streetDistanceMeters": 16.5
+  },
+  "way/1303986846": {
+    "street": "Rruga Mihal Grameno",
+    "streetDistanceMeters": 13.6
+  },
+  "way/1303998728": {
+    "street": "Rruga Herman Gmeiner",
+    "streetDistanceMeters": 15.2
+  },
+  "way/1304343053": {
+    "street": "Rruga Bedri Çullhaj",
+    "streetDistanceMeters": 9.2
+  },
+  "way/1304732121": {
+    "street": "Rruga Dalip Zavalani",
+    "streetDistanceMeters": 0.7
+  },
+  "way/1304735647": {
+    "street": "Rruga Pjetër Budi",
+    "streetDistanceMeters": 32.1
+  },
+  "way/1304744485": {
+    "street": "Rruga Kadri Kërçiku",
+    "streetDistanceMeters": 16.0
+  },
+  "way/1305137465": {
+    "street": "Rruga Myslym Keta",
+    "streetDistanceMeters": 18.6
+  },
+  "way/1305139669": {
+    "street": "Rruga Myslym Keta",
+    "streetDistanceMeters": 37.2
+  },
+  "way/1305139685": {
+    "street": "Rruga Myslym Keta",
+    "streetDistanceMeters": 12.0
+  },
+  "way/1305398780": {
+    "street": "Rruga Napolon Roshi",
+    "streetDistanceMeters": 10.7
+  },
+  "way/1305398781": {
+    "street": "Rruga Besim Fagu",
+    "streetDistanceMeters": 12.1
+  },
+  "way/1305398787": {
+    "street": "Rruga Vedat Kokona",
+    "streetDistanceMeters": 14.5
+  },
+  "way/1305407776": {
+    "street": "Rruga Vedat Kokona",
+    "streetDistanceMeters": 13.5
+  },
+  "way/1305407786": {
+    "street": "Rruga Selaudin Zorba",
+    "streetDistanceMeters": 13.1
+  },
+  "way/1305474859": {
+    "street": "Rruga Jakov Xoxa",
+    "streetDistanceMeters": 48.3
+  },
+  "way/1305482618": {
+    "street": "Rruga Ibrahim Brahja",
+    "streetDistanceMeters": 29.5
+  },
+  "way/1305543519": {
+    "street": "Rruga Nikolla Zoraqi",
+    "streetDistanceMeters": 58.0
+  },
+  "way/1305543522": {
+    "street": "Rruga Nikolla Zoraqi",
+    "streetDistanceMeters": 13.2
+  },
+  "way/1306937783": {
+    "street": "Rruga Ali Visha",
+    "streetDistanceMeters": 9.6
+  },
+  "way/1307860648": {
+    "street": "Rruga Marie Logoreci",
+    "streetDistanceMeters": 51.4
+  },
+  "way/1311278938": {
+    "street": "Rruga Saimir Duçkollari",
+    "streetDistanceMeters": 36.4
+  },
+  "way/1311278944": {
+    "street": "Rruga Bajo Topulli",
+    "streetDistanceMeters": 52.4
+  },
+  "way/1311295459": {
+    "street": "Rruga Ali Shefqeti",
+    "streetDistanceMeters": 15.3
+  },
+  "way/1311300631": {
+    "street": "Rruga Fransua Pukvil",
+    "streetDistanceMeters": 51.0
+  },
+  "way/1311635513": {
+    "street": "Rruga Aleksandër Marteli",
+    "streetDistanceMeters": 15.3
+  },
+  "way/1311755476": {
+    "street": "Rruga Sauku",
+    "streetDistanceMeters": 15.5
+  },
+  "way/1312599919": {
+    "street": "Rruga Aleksandër Marteli",
+    "streetDistanceMeters": 14.5
+  },
+  "way/1312599939": {
+    "street": "Rruga Abdyl Shkreta",
+    "streetDistanceMeters": 14.9
+  },
+  "way/1313097163": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 61.1
+  },
+  "way/1313097164": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1313097165": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 24.1
+  },
+  "way/1313548606": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1313553206": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1314065896": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1314155164": {
+    "street": "Rruga Hamdi Ferhati",
+    "streetDistanceMeters": 7.4
+  },
+  "way/1314691118": {
+    "street": "Rruga Qemal Draçini",
+    "streetDistanceMeters": 19.9
+  },
+  "way/1315149805": {
+    "street": "Rruga Hasan Vogli",
+    "streetDistanceMeters": 19.3
+  },
+  "way/1315149808": {
+    "street": "Rruga Hasan Vogli",
+    "streetDistanceMeters": 22.7
+  },
+  "way/1315152362": {
+    "street": "Rruga Gjon Nikollë Kazai",
+    "streetDistanceMeters": 15.4
+  },
+  "way/1315152364": {
+    "street": "Rruga Gjon Nikollë Kazai",
+    "streetDistanceMeters": 16.5
+  },
+  "way/1315152366": {
+    "street": "Rruga Gjon Nikollë Kazai",
+    "streetDistanceMeters": 9.9
+  },
+  "way/1315588544": {
+    "street": "Rruga Kol Idromeno",
+    "streetDistanceMeters": 15.5
+  },
+  "way/1315588545": {
+    "street": "Rruga Kokonozeve",
+    "streetDistanceMeters": 11.4
+  },
+  "way/1315592800": {
+    "street": "Rruga Marie Kraja",
+    "streetDistanceMeters": 25.7
+  },
+  "way/1315595443": {
+    "street": "Rruga Bejto Isufi",
+    "streetDistanceMeters": 8.3
+  },
+  "way/1317295552": {
+    "street": "Rruga Luleve",
+    "streetDistanceMeters": 13.8
+  },
+  "way/1317481187": {
+    "street": "Rruga Namik Delvina",
+    "streetDistanceMeters": 7.1
+  },
+  "way/1317484677": {
+    "street": "Rruga Pasho Hysa",
+    "streetDistanceMeters": 14.1
+  },
+  "way/1317484682": {
+    "street": "Rruga Pasho Hysa",
+    "streetDistanceMeters": 16.6
+  },
+  "way/1317578555": {
+    "street": "Rruga Dylbere Vaqari",
+    "streetDistanceMeters": 6.2
+  },
+  "way/1317578562": {
+    "street": "Rruga Namik Delvina",
+    "streetDistanceMeters": 6.0
+  },
+  "way/1317586158": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 6.0
+  },
+  "way/1317718401": {
+    "street": "Rruga Ramadan Zaskoci",
+    "streetDistanceMeters": 37.2
+  },
+  "way/1317724269": {
+    "street": "Rruga Pjetër Budi",
+    "streetDistanceMeters": 26.9
+  },
+  "way/1317726915": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 35.9
+  },
+  "way/1317730430": {
+    "street": "Rruga Namik Delvina",
+    "streetDistanceMeters": 34.9
+  },
+  "way/1317730433": {
+    "street": "Rruga Ismet Gusia",
+    "streetDistanceMeters": 12.5
+  },
+  "way/1317730434": {
+    "street": "Rruga Ismet Gusia",
+    "streetDistanceMeters": 11.2
+  },
+  "way/1317730436": {
+    "street": "Rruga Ismet Gusia",
+    "streetDistanceMeters": 13.6
+  },
+  "way/1318201117": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 9.6
+  },
+  "way/1319046446": {
+    "street": "Rruga Fuat Toptani",
+    "streetDistanceMeters": 22.3
+  },
+  "way/1319046448": {
+    "street": "Rruga Fuat Toptani",
+    "streetDistanceMeters": 16.9
+  },
+  "way/1319055943": {
+    "street": "Rruga Ramadan Zaskoci",
+    "streetDistanceMeters": 7.4
+  },
+  "way/1319723554": {
+    "street": "Rruga Dr. Shefqet Ndroqi",
+    "streetDistanceMeters": 17.8
+  },
+  "way/1319727690": {
+    "street": "Rruga Grigor Cilka",
+    "streetDistanceMeters": 15.5
+  },
+  "way/1335133793": {
+    "street": "Rruga Danish Jukniu",
+    "streetDistanceMeters": 50.0
+  },
+  "way/1347844788": {
+    "street": "Rruga Dhimiter Mole",
+    "streetDistanceMeters": 68.6
+  },
+  "way/1348768468": {
+    "street": "Unaza e Madhe e Tiranës",
+    "streetDistanceMeters": 20.8
+  },
+  "way/1352798776": {
+    "street": "Rruga 5 Maji",
+    "streetDistanceMeters": 18.8
+  },
+  "node/1395911094": {
+    "street": "Rruga Panorama",
+    "streetDistanceMeters": 22.2
+  },
+  "way/1433323260": {
+    "street": "Rruga Dali Ndreu",
+    "streetDistanceMeters": 10.2
+  },
+  "way/1444574566": {
+    "street": "Rruga Odhise Paskali",
+    "streetDistanceMeters": 13.0
+  },
+  "way/1461531496": {
+    "street": "Rruga Marubi",
+    "streetDistanceMeters": 36.8
+  },
+  "way/1481407721": {
+    "street": "Rruga Gani Kryeziu",
+    "streetDistanceMeters": 12.5
+  },
+  "way/1482335163": {
+    "street": "Rruga Ali Riza Kolonja",
+    "streetDistanceMeters": 27.9
+  },
+  "way/1482694377": {
+    "street": "Rruga Ibrahim Rugova",
+    "streetDistanceMeters": 4.6
+  },
+  "way/1552917130": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 57.0
+  },
+  "way/1552917132": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 18.5
+  },
+  "way/1566608593": {
+    "street": "Rruga Prokop Mima",
+    "streetDistanceMeters": 44.6
+  },
+  "way/1567998230": {
+    "street": "Rruga Haki Rexhep Kodra",
+    "streetDistanceMeters": 7.1
+  },
+  "way/1568000766": {
+    "street": "Rruga Gjuzepina Kosturi",
+    "streetDistanceMeters": 17.9
+  },
+  "way/1568003801": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "way/1568512664": {
+    "street": "Rruga Jordan Misja",
+    "streetDistanceMeters": 22.7
+  },
+  "way/1568637914": {
+    "street": "Rruga Hydajet Lezha",
+    "streetDistanceMeters": 33.8
+  },
+  "way/1569565578": {
+    "street": "Rruga Feizi Hizmo",
+    "streetDistanceMeters": 57.0
+  },
+  "way/1573775569": {
+    "street": "Rruga Hysni Gërbolli",
+    "streetDistanceMeters": 47.6
+  },
+  "way/1576395261": {
+    "street": "Rruga Kokonozeve",
+    "streetDistanceMeters": 13.9
+  },
+  "way/1592496716": {
+    "street": "Rruga Kadri Aziz Hoxha",
+    "streetDistanceMeters": 22.0
+  },
+  "node/2173411205": {
+    "street": "Sheshi Italia",
+    "streetDistanceMeters": 51.1
+  },
+  "node/2276054026": {
+    "street": "Rruga Luigj Gurakuqi",
+    "streetDistanceMeters": 65.9
+  },
+  "node/2619900458": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/4572948804": {
+    "street": "Rruga Don Bosko",
+    "streetDistanceMeters": 79.7
+  },
+  "node/4572948805": {
+    "street": "Rruga Egnatia",
+    "streetDistanceMeters": 28.3
+  },
+  "node/4576336803": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 11.4
+  },
+  "node/4576336804": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 10.2
+  },
+  "node/4576336805": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 11.1
+  },
+  "node/4576336806": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 10.2
+  },
+  "node/4576336807": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 10.3
+  },
+  "node/4576336808": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 10.4
+  },
+  "node/4576336809": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 11.4
+  },
+  "node/4576336870": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 59.9
+  },
+  "node/4576336872": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 75.6
+  },
+  "node/4576336873": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/4576336874": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/4578218492": {
+    "street": "Rruga Mihal Duri",
+    "streetDistanceMeters": 30.7
+  },
+  "node/4579868079": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/4579868642": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/4579868652": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/4579868655": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 62.8
+  },
+  "node/8628967702": {
+    "street": "Rruga Qamil Poda",
+    "streetDistanceMeters": 7.0
+  },
+  "node/10914758249": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 3.6
+  },
+  "node/10914758250": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 3.7
+  },
+  "node/10914758251": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 3.2
+  },
+  "node/10914758252": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 3.1
+  },
+  "node/10914758253": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 4.6
+  },
+  "node/10914758254": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 4.2
+  },
+  "node/10914758255": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 3.4
+  },
+  "node/10914758256": {
+    "street": "Rruga Paisi Vodica",
+    "streetDistanceMeters": 4.1
+  },
+  "node/10914758257": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/10914758258": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/10914758259": {
+    "street": "Rruga Jusuf Gërvalla",
+    "streetDistanceMeters": 63.9
+  },
+  "node/10914758260": {
+    "street": "Rruga Jusuf Gërvalla",
+    "streetDistanceMeters": 58.3
+  },
+  "node/10914758261": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/10914758262": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/10922495911": {
+    "street": "Rruga Ana Komnena",
+    "streetDistanceMeters": 19.5
+  },
+  "node/10922697140": {
+    "street": "Rruga Frosina Plaku",
+    "streetDistanceMeters": 59.5
+  },
+  "node/10922697148": {
+    "street": "Rruga Frosina Plaku",
+    "streetDistanceMeters": 2.3
+  },
+  "node/10925245855": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/10925245856": {
+    "street": "Rruga Leonard Frroku",
+    "streetDistanceMeters": 68.4
+  },
+  "node/10925245857": {
+    "street": "Rruga Kristaq Mone",
+    "streetDistanceMeters": 36.9
+  },
+  "node/10925283453": {
+    "street": "Rruga Skënder Shtylla",
+    "streetDistanceMeters": 57.9
+  },
+  "node/10937966245": {
+    "street": "Rruga Komuna e Parisit",
+    "streetDistanceMeters": 3.7
+  },
+  "node/10937966246": {
+    "street": "Rruga Komuna e Parisit",
+    "streetDistanceMeters": 4.3
+  },
+  "node/10942934490": {
+    "street": "Rruga Ferit Xhajko",
+    "streetDistanceMeters": 5.1
+  },
+  "node/10942934491": {
+    "street": "Rruga Ferit Xhajko",
+    "streetDistanceMeters": 5.6
+  },
+  "node/10942934492": {
+    "street": "Rruga Ferit Xhajko",
+    "streetDistanceMeters": 4.9
+  },
+  "node/10968374720": {
+    "street": "Rruga Sheh Ahmet Pazari",
+    "streetDistanceMeters": 57.8
+  },
+  "node/10991126383": {
+    "street": "Rruga Shyqyri Bërxolli",
+    "streetDistanceMeters": 29.1
+  },
+  "node/10991161507": {
+    "street": "Rruga Shyqyri Bërxolli",
+    "streetDistanceMeters": 9.9
+  },
+  "node/10992694462": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 4.5
+  },
+  "node/10992694463": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 1.6
+  },
+  "node/10992694464": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 1.6
+  },
+  "node/10992694465": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 1.8
+  },
+  "node/10992694466": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 1.2
+  },
+  "node/10992694467": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 2.0
+  },
+  "node/10992694468": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 1.5
+  },
+  "node/10992694469": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 2.6
+  },
+  "node/10992694470": {
+    "street": "Rruga e Dafinave",
+    "streetDistanceMeters": 2.1
+  },
+  "node/11072021957": {
+    "street": "Rruga Shefqet Musaraj",
+    "streetDistanceMeters": 2.6
+  },
+  "node/11072104913": {
+    "street": "Rruga Muhamet Gjollesha",
+    "streetDistanceMeters": 29.9
+  },
+  "node/11072148880": {
+    "street": "Rruga Sulejman Pitarka",
+    "streetDistanceMeters": 30.1
+  },
+  "node/11072167872": {
+    "street": "Rruga Gani Luzi",
+    "streetDistanceMeters": 2.8
+  },
+  "node/11074219725": {
+    "street": "Rruga Haxhi Hysen Dalliu",
+    "streetDistanceMeters": 44.0
+  },
+  "node/11074266547": {
+    "street": "Rruga Sandër Prosi",
+    "streetDistanceMeters": 2.7
+  },
+  "node/11076088627": {
+    "street": "Rruga Naim Frashëri",
+    "streetDistanceMeters": 1.7
+  },
+  "node/11076142550": {
+    "street": "Rruga Sandër Prosi",
+    "streetDistanceMeters": 3.2
+  },
+  "node/11076187046": {
+    "street": "Rruga Naim Frashëri",
+    "streetDistanceMeters": 1.5
+  },
+  "node/11076187047": {
+    "street": "Rruga Naim Frashëri",
+    "streetDistanceMeters": 2.2
+  },
+  "node/11076187085": {
+    "street": "Rruga Sandër Prosi",
+    "streetDistanceMeters": 2.6
+  },
+  "node/11081948875": {
+    "street": "Rruga Musa Maçi",
+    "streetDistanceMeters": 14.4
+  },
+  "node/11081948888": {
+    "street": "Rruga Riza Jasa",
+    "streetDistanceMeters": 2.5
+  },
+  "node/11092506560": {
+    "street": "Rruga Ramazan Demneri",
+    "streetDistanceMeters": 27.0
+  },
+  "node/11092536867": {
+    "street": "Rruga Myslym Shyri",
+    "streetDistanceMeters": 4.0
+  },
+  "node/11092536868": {
+    "street": "Rruga Myslym Shyri",
+    "streetDistanceMeters": 3.1
+  },
+  "node/11092536869": {
+    "street": "Rruga Myslym Shyri",
+    "streetDistanceMeters": 2.3
+  },
+  "node/11092536870": {
+    "street": "Rruga Myslym Shyri",
+    "streetDistanceMeters": 1.9
+  },
+  "node/11106075909": {
+    "street": "Rruga Emin Duraku",
+    "streetDistanceMeters": 2.3
+  },
+  "node/11117957163": {
+    "street": "Rruga Andon Zako Çajupi",
+    "streetDistanceMeters": 37.8
+  },
+  "node/11117968902": {
+    "street": "Rruga Brigada VIII",
+    "streetDistanceMeters": 41.0
+  },
+  "node/11123994305": {
+    "street": "Rruga Ibrahim Rugova",
+    "streetDistanceMeters": 31.7
+  },
+  "node/11123994312": {
+    "street": "Rruga Vaso Pasha",
+    "streetDistanceMeters": 29.3
+  },
+  "node/11135812896": {
+    "street": "Rruga Haxhi Kika",
+    "streetDistanceMeters": 4.6
+  },
+  "node/11135812897": {
+    "street": "Rruga Haxhi Kika",
+    "streetDistanceMeters": 3.5
+  },
+  "node/11135908269": {
+    "street": "Rruga 22",
+    "streetDistanceMeters": 1.8
+  },
+  "node/11135908270": {
+    "street": "Rruga 22",
+    "streetDistanceMeters": 2.7
+  },
+  "node/11138775020": {
+    "street": "Rruga Dhimitër Shuteriqi",
+    "streetDistanceMeters": 3.4
+  },
+  "node/11138775045": {
+    "street": "Rruga Medar Shtylla",
+    "streetDistanceMeters": 25.7
+  },
+  "node/11138792827": {
+    "street": "Rruga Prokop Mima",
+    "streetDistanceMeters": 52.0
+  },
+  "node/11140033437": {
+    "street": "Rruga Ramiz Kovaçi",
+    "streetDistanceMeters": 2.5
+  },
+  "node/11142121638": {
+    "street": "Rruga Sulejman Delvina",
+    "streetDistanceMeters": 27.1
+  },
+  "node/11156231229": {
+    "street": "Rruga Don Bosko",
+    "streetDistanceMeters": 32.7
+  },
+  "node/11159668742": {
+    "street": "Rruga Sami Frashëri",
+    "streetDistanceMeters": 32.1
+  },
+  "node/11159735685": {
+    "street": "Rruga Margarita Tutulani",
+    "streetDistanceMeters": 5.7
+  },
+  "node/11159735686": {
+    "street": "Rruga Margarita Tutulani",
+    "streetDistanceMeters": 6.4
+  },
+  "node/11159817335": {
+    "street": "Rruga Zef Jubani",
+    "streetDistanceMeters": 6.6
+  },
+  "node/11160686252": {
+    "street": "Rruga e Dibrës",
+    "streetDistanceMeters": 3.7
+  },
+  "node/11163682220": {
+    "street": "Rruga Don Bosko",
+    "streetDistanceMeters": 8.3
+  },
+  "node/11163700393": {
+    "street": "Rruga Sulejman Delvina",
+    "streetDistanceMeters": 1.4
+  },
+  "node/11163803777": {
+    "street": "Rruga Hasan Alla",
+    "streetDistanceMeters": 22.8
+  },
+  "node/11163915015": {
+    "street": "Rruga Osman Myderrizi",
+    "streetDistanceMeters": 2.6
+  },
+  "node/11168192715": {
+    "street": "Rruga Adem Jashari",
+    "streetDistanceMeters": 21.8
+  },
+  "node/11168192731": {
+    "street": "Rruga Qamil Poda",
+    "streetDistanceMeters": 39.6
+  },
+  "node/11168198669": {
+    "street": "Rruga Lidhja e Prizrenit",
+    "streetDistanceMeters": 17.6
+  },
+  "node/11168353014": {
+    "street": "Rruga Sami Frashëri",
+    "streetDistanceMeters": 45.5
+  },
+  "node/11168400539": {
+    "street": "Rruga Sami Frashëri",
+    "streetDistanceMeters": 33.1
+  },
+  "node/11168400541": {
+    "street": "Rruga Nikolla Tupe",
+    "streetDistanceMeters": 20.2
+  },
+  "node/11172704662": {
+    "street": "Rruga Abdyl Frashëri",
+    "streetDistanceMeters": 44.5
+  },
+  "node/11172834000": {
+    "street": "Rruga Ibrahim Rugova",
+    "streetDistanceMeters": 28.6
+  },
+  "node/11173126784": {
+    "street": "Rruga Jeronim De Rada",
+    "streetDistanceMeters": 4.1
+  },
+  "node/11173126827": {
+    "street": "Rruga Xhorxh W. Bush",
+    "streetDistanceMeters": 30.7
+  },
+  "node/11177872785": {
+    "street": "Rruga Faik Konica",
+    "streetDistanceMeters": 27.7
+  },
+  "node/11177892605": {
+    "street": "Rruga Dritan Mezini",
+    "streetDistanceMeters": 28.6
+  },
+  "node/11182102730": {
+    "street": "Rruga Jul Variboba",
+    "streetDistanceMeters": 5.3
+  },
+  "node/11182102731": {
+    "street": "Rruga Jul Variboba",
+    "streetDistanceMeters": 6.6
+  },
+  "node/11182230941": {
+    "street": "Rruga Fadil Rada",
+    "streetDistanceMeters": 34.8
+  },
+  "node/11182241229": {
+    "street": "Rruga Tefta Tashko Koço",
+    "streetDistanceMeters": 13.5
+  },
+  "node/11186748095": {
+    "street": "Rruga e Atjonit",
+    "streetDistanceMeters": 44.2
+  },
+  "node/11186799414": {
+    "street": "Rruga Shenasi Dishnica",
+    "streetDistanceMeters": 27.8
+  },
+  "node/11194900493": {
+    "street": "Rruga Mahmut Xheliu",
+    "streetDistanceMeters": 4.0
+  },
+  "node/11194930226": {
+    "street": "Rruga Hasan Ceka",
+    "streetDistanceMeters": 5.2
+  },
+  "node/11194938842": {
+    "street": "Rruga Don Bosko",
+    "streetDistanceMeters": 5.3
+  },
+  "node/11197428481": {
+    "street": "Rruga Fadil Rada",
+    "streetDistanceMeters": 26.1
+  },
+  "node/11197428482": {
+    "street": "Rruga Norbert Jokl",
+    "streetDistanceMeters": 14.5
+  },
+  "node/11201060794": {
+    "street": "Rruga Remzi Hoxha",
+    "streetDistanceMeters": 22.4
+  },
+  "node/11201081637": {
+    "street": "Rruga Memo Meto",
+    "streetDistanceMeters": 2.1
+  },
+  "node/11201081638": {
+    "street": "Rruga Memo Meto",
+    "streetDistanceMeters": 4.2
+  },
+  "node/11201081639": {
+    "street": "Rruga Memo Meto",
+    "streetDistanceMeters": 3.9
+  },
+  "node/11201081640": {
+    "street": "Rruga Memo Meto",
+    "streetDistanceMeters": 3.9
+  },
+  "node/11216324812": {
+    "street": "Rruga Dhimitër Shuteriqi",
+    "streetDistanceMeters": 30.5
+  },
+  "node/11341123482": {
+    "street": "Rruga Ibrahim Ndroqi",
+    "streetDistanceMeters": 2.2
+  },
+  "node/11341875850": {
+    "street": "Rruga Haxhi Hysen Dalliu",
+    "streetDistanceMeters": 2.6
+  },
+  "node/11341875858": {
+    "street": "Rruga Hamid Shijaku",
+    "streetDistanceMeters": 3.4
+  },
+  "node/11360904222": {
+    "street": "Rruga Vllazën Huta",
+    "streetDistanceMeters": 16.1
+  },
+  "node/11360904229": {
+    "street": "Rruga Vllazën Huta",
+    "streetDistanceMeters": 12.0
+  },
+  "node/11360904235": {
+    "street": "Rruga Vexhi Buharaja",
+    "streetDistanceMeters": 9.3
+  },
+  "node/11360952532": {
+    "street": "Sheshi Brryli",
+    "streetDistanceMeters": 27.0
+  },
+  "node/11361045246": {
+    "street": "Rruga Ramazan Dema",
+    "streetDistanceMeters": 3.6
+  },
+  "node/11361058288": {
+    "street": "Rruga Ludovik Shllaku",
+    "streetDistanceMeters": 39.6
+  },
+  "node/11361058294": {
+    "street": "Rruga Hoxha Tahsin",
+    "streetDistanceMeters": 34.0
+  },
+  "node/11384694880": {
+    "street": "Rruga Isa Boletini",
+    "streetDistanceMeters": 33.3
+  },
+  "node/11386275916": {
+    "street": "Rruga Vehbi Agolli",
+    "streetDistanceMeters": 16.3
+  },
+  "node/11386295698": {
+    "street": "Rruga Beqir Luga",
+    "streetDistanceMeters": 21.5
+  },
+  "node/11386296266": {
+    "street": "Rruga Johan Fon Han",
+    "streetDistanceMeters": 5.2
+  },
+  "node/11386348201": {
+    "street": "Rruga Rifat Bodinaku",
+    "streetDistanceMeters": 38.0
+  },
+  "node/11386381372": {
+    "street": "Rruga Shyqyri Ishmi",
+    "streetDistanceMeters": 20.6
+  },
+  "node/11386381388": {
+    "street": "Rruga Petro Nini Luarasi",
+    "streetDistanceMeters": 40.1
+  },
+  "node/11413515364": {
+    "street": "Rruga Ndre Mjeda",
+    "streetDistanceMeters": 33.8
+  },
+  "node/11413557219": {
+    "street": "Rruga Ylbere Bylykbashi",
+    "streetDistanceMeters": 28.1
+  },
+  "node/11413557223": {
+    "street": "Rruga Emil Lëgrand",
+    "streetDistanceMeters": 2.5
+  },
+  "node/11413557224": {
+    "street": "Rruga Emil Lëgrand",
+    "streetDistanceMeters": 2.7
+  },
+  "node/11413602399": {
+    "street": "Rruga Emil Lëgrand",
+    "streetDistanceMeters": 23.4
+  },
+  "node/11417453011": {
+    "street": "Rruga Ylbere Bylykbashi",
+    "streetDistanceMeters": 25.4
+  },
+  "node/11417550352": {
+    "street": "Rruga Ylbere Bylykbashi",
+    "streetDistanceMeters": 3.8
+  },
+  "node/11421113731": {
+    "street": "Rruga Grigor Gjirokastriti",
+    "streetDistanceMeters": 11.5
+  },
+  "node/11421113732": {
+    "street": "Rruga Grigor Gjirokastriti",
+    "streetDistanceMeters": 11.7
+  },
+  "node/11421113733": {
+    "street": "Rruga Grigor Gjirokastriti",
+    "streetDistanceMeters": 11.6
+  },
+  "node/11421113734": {
+    "street": "Rruga Grigor Gjirokastriti",
+    "streetDistanceMeters": 10.1
+  },
+  "node/11421770818": {
+    "street": "Rruga Ali Jegeni",
+    "streetDistanceMeters": 32.8
+  },
+  "node/11421770845": {
+    "street": "Rruga Sabaudin Gabrani",
+    "streetDistanceMeters": 14.8
+  },
+  "node/11429415375": {
+    "street": "Rruga Tre Dëshmorët",
+    "streetDistanceMeters": 11.6
+  },
+  "node/11429483767": {
+    "street": "Rruga Dritan Hoxha",
+    "streetDistanceMeters": 22.3
+  },
+  "node/11432890674": {
+    "street": "Rruga Kongresi i Lushnjës",
+    "streetDistanceMeters": 30.6
+  },
+  "node/11432924874": {
+    "street": "Rruga Frosina Plaku",
+    "streetDistanceMeters": 55.6
+  },
+  "node/11432924875": {
+    "street": "Rruga Frosina Plaku",
+    "streetDistanceMeters": 26.7
+  },
+  "node/11514909963": {
+    "street": "Rruga Llazi Miho",
+    "streetDistanceMeters": 40.7
+  },
+  "node/11515012656": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/11544719472": {
+    "street": "Rruga Siri Kodra",
+    "streetDistanceMeters": 30.5
+  },
+  "node/11557793913": {
+    "street": "Rruga Omer Nishani",
+    "streetDistanceMeters": 3.7
+  },
+  "node/11557823518": {
+    "street": "Rruga Adriatik Kallulli",
+    "streetDistanceMeters": 33.9
+  },
+  "node/11557889560": {
+    "street": "Rruga Hysen Hasan Huqi",
+    "streetDistanceMeters": 9.1
+  },
+  "node/11558041346": {
+    "street": "Rruga Besim Daja",
+    "streetDistanceMeters": 4.9
+  },
+  "node/11565724732": {
+    "street": "Rruga Hoxha Tahsin",
+    "streetDistanceMeters": 26.6
+  },
+  "node/11649305924": {
+    "street": "Rruga Ibrahim Rugova",
+    "streetDistanceMeters": 28.7
+  },
+  "node/11669842819": {
+    "street": "Rruga Xhanfize Keko",
+    "streetDistanceMeters": 65.6
+  },
+  "node/11669842820": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 78.4
+  },
+  "node/11673825730": {
+    "street": "Rruga Gjergj Legisi",
+    "streetDistanceMeters": 15.5
+  },
+  "node/11678457976": {
+    "street": "Rruga Skënder Xhiku",
+    "streetDistanceMeters": 3.0
+  },
+  "node/11678457977": {
+    "street": "Rruga Skënder Xhiku",
+    "streetDistanceMeters": 6.5
+  },
+  "node/11678457998": {
+    "street": "Rruga Xhanfize Keko",
+    "streetDistanceMeters": 30.8
+  },
+  "node/11711955404": {
+    "street": "Rruga Drini Ohri",
+    "streetDistanceMeters": 17.8
+  },
+  "node/11712064630": {
+    "street": "Rruga Anri Buazen",
+    "streetDistanceMeters": 4.4
+  },
+  "node/11728068159": {
+    "street": "Rruga Dervish Hatixhe",
+    "streetDistanceMeters": 19.2
+  },
+  "node/11738011656": {
+    "street": "Rruga Ali Begeja",
+    "streetDistanceMeters": 37.9
+  },
+  "node/11738039371": {
+    "street": "Rruga Musa Maçi",
+    "streetDistanceMeters": 32.8
+  },
+  "node/11738059475": {
+    "street": "Rruga Thanas Ziko",
+    "streetDistanceMeters": 39.7
+  },
+  "node/11738059481": {
+    "street": "Rruga Thanas Ziko",
+    "streetDistanceMeters": 30.9
+  },
+  "node/11742772426": {
+    "street": "Rruga Muharrem Gurra",
+    "streetDistanceMeters": 3.1
+  },
+  "node/11751844611": {
+    "street": "Rruga Thanas Ziko",
+    "streetDistanceMeters": 27.9
+  },
+  "node/11751844612": {
+    "street": "Rruga Thanas Ziko",
+    "streetDistanceMeters": 26.1
+  },
+  "node/11751854759": {
+    "street": "Rruga 4 Dëshmorët",
+    "streetDistanceMeters": 25.2
+  },
+  "node/11751870452": {
+    "street": "Rruga Demir Gashi",
+    "streetDistanceMeters": 7.2
+  },
+  "node/11755375286": {
+    "street": "Rruga 5 Maji",
+    "streetDistanceMeters": 5.7
+  },
+  "node/11756614104": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 3.0
+  },
+  "node/11756614105": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 3.1
+  },
+  "node/11756614106": {
+    "street": "Rruga Imer Ndregjoni",
+    "streetDistanceMeters": 2.3
+  },
+  "node/11769809191": {
+    "street": "Bulevardi Bajram Curri",
+    "streetDistanceMeters": 65.6
+  },
+  "node/11769809203": {
+    "street": "Rruga Shyqyri Ishmi",
+    "streetDistanceMeters": 46.2
+  },
+  "node/11769866140": {
+    "street": "Rruga Petro Nini Luarasi",
+    "streetDistanceMeters": 57.6
+  },
+  "node/11769866162": {
+    "street": "Rruga Zonja Çurre",
+    "streetDistanceMeters": 4.9
+  },
+  "node/11769866163": {
+    "street": "Rruga Shyqyri Ishmi",
+    "streetDistanceMeters": 20.1
+  },
+  "node/11773629165": {
+    "street": "Rruga Ali Demi",
+    "streetDistanceMeters": 14.1
+  },
+  "node/11773634487": {
+    "street": "Rruga Gjeneral Rrahman Parllaku",
+    "streetDistanceMeters": 47.7
+  },
+  "node/11774001876": {
+    "street": "Rruga Ali Demi",
+    "streetDistanceMeters": 14.6
+  },
+  "node/11787852560": {
+    "street": "Rruga Sali Nivica",
+    "streetDistanceMeters": 30.5
+  },
+  "node/11787969733": {
+    "street": "Rruga Nasi Pavllo",
+    "streetDistanceMeters": 3.5
+  },
+  "node/11793823960": {
+    "street": "Rruga Jan Kukuzeli",
+    "streetDistanceMeters": 2.7
+  },
+  "node/11793823962": {
+    "street": "Rruga Jan Kukuzeli",
+    "streetDistanceMeters": 3.6
+  },
+  "node/11845594952": {
+    "street": "Rruga Ilia Xhokaxhi",
+    "streetDistanceMeters": 4.6
+  },
+  "node/11845594953": {
+    "street": "Rruga Ilia Xhokaxhi",
+    "streetDistanceMeters": 8.6
+  },
+  "node/11875178470": {
+    "street": "Rruga Nasi Pavllo",
+    "streetDistanceMeters": 7.1
+  },
+  "node/11875178486": {
+    "street": "Rruga Thoma Avrami",
+    "streetDistanceMeters": 5.5
+  },
+  "node/11908264085": {
+    "street": "Rruga Stefanaq Pollo",
+    "streetDistanceMeters": 4.7
+  },
+  "node/11908264086": {
+    "street": "Rruga Stefanaq Pollo",
+    "streetDistanceMeters": 4.3
+  },
+  "node/11908264087": {
+    "street": "Rruga Kujtim Laro",
+    "streetDistanceMeters": 35.1
+  },
+  "node/11908264088": {
+    "street": "Rruga Kujtim Laro",
+    "streetDistanceMeters": 41.7
+  },
+  "node/11908264091": {
+    "street": "Rruga Stefanaq Pollo",
+    "streetDistanceMeters": 16.2
+  },
+  "node/11909684772": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 20.5
+  },
+  "node/11914272920": {
+    "street": "Rruga Dervish Hekali",
+    "streetDistanceMeters": 4.2
+  },
+  "node/11927123877": {
+    "street": "Rruga Kahreman Ylli",
+    "streetDistanceMeters": 28.0
+  },
+  "node/11945367407": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 5.0
+  },
+  "node/11945402674": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 53.2
+  },
+  "node/11945402675": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 47.8
+  },
+  "node/11945402676": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 35.2
+  },
+  "node/11945402677": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 5.1
+  },
+  "node/11945402678": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 44.0
+  },
+  "node/11945402686": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 51.7
+  },
+  "node/11945402687": {
+    "street": "Rruga Belul Hatibi",
+    "streetDistanceMeters": 27.0
+  },
+  "node/11952382495": {
+    "street": "Rruga Jusuf Gërvalla",
+    "streetDistanceMeters": 51.5
+  },
+  "node/11959204816": {
+    "street": "Rruga Spiro Çipi",
+    "streetDistanceMeters": 3.2
+  },
+  "node/11959216513": {
+    "street": "Rruga Hysen Xhura",
+    "streetDistanceMeters": 24.8
+  },
+  "node/11959216514": {
+    "street": "Rruga Hysen Xhura",
+    "streetDistanceMeters": 37.4
+  },
+  "node/11959216515": {
+    "street": "Rruga Hysen Xhura",
+    "streetDistanceMeters": 30.4
+  },
+  "node/11959224921": {
+    "street": "Rruga Hysen Xhura",
+    "streetDistanceMeters": 45.7
+  },
+  "node/11961384468": {
+    "street": "Rruga Leka I Madh",
+    "streetDistanceMeters": 18.5
+  },
+  "node/11965650653": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 24.1
+  },
+  "node/11966303076": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 17.0
+  },
+  "node/11966303077": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 18.4
+  },
+  "node/11966303084": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 15.5
+  },
+  "node/11966303093": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 5.1
+  },
+  "node/11968063311": {
+    "street": "Rruga Tre Vëllezërit Kondi",
+    "streetDistanceMeters": 8.0
+  },
+  "node/11968073786": {
+    "street": "Rruga Gjeneral Nichols",
+    "streetDistanceMeters": 6.1
+  },
+  "node/11968073811": {
+    "street": "Rruga Gjeneral Nichols",
+    "streetDistanceMeters": 4.3
+  },
+  "node/11968073812": {
+    "street": "Rruga Gjeneral Nichols",
+    "streetDistanceMeters": 5.9
+  },
+  "node/11968073813": {
+    "street": "Rruga Gjeneral Nichols",
+    "streetDistanceMeters": 3.6
+  },
+  "node/11969184529": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 7.2
+  },
+  "node/11969184530": {
+    "street": "Rruga e Elbasanit",
+    "streetDistanceMeters": 77.2
+  },
+  "node/11976523793": {
+    "street": "Rruga Stefanaq Pollo",
+    "streetDistanceMeters": 4.9
+  },
+  "node/11976575906": {
+    "street": "Rruga Pjetër Dungu",
+    "streetDistanceMeters": 18.2
+  },
+  "node/11976688986": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/11976688996": {
+    "street": "Rruga Pjetër Dungu",
+    "streetDistanceMeters": 58.6
+  },
+  "node/11976738107": {
+    "street": "Rruga Agim Prodani",
+    "streetDistanceMeters": 7.2
+  },
+  "node/11978009188": {
+    "street": "Rruga Artan Boriçi",
+    "streetDistanceMeters": 43.1
+  },
+  "node/12042738447": {
+    "street": "Rruga Medar Shtylla",
+    "streetDistanceMeters": 3.1
+  },
+  "node/12053831970": {
+    "street": "Rruga Haki Stërmilli",
+    "streetDistanceMeters": 4.1
+  },
+  "node/12053831972": {
+    "street": "Rruga Hamdi Cullhaj",
+    "streetDistanceMeters": 23.3
+  },
+  "node/12055441400": {
+    "street": "Rruga Vedat Kokona",
+    "streetDistanceMeters": 7.0
+  },
+  "node/12055456476": {
+    "street": "Rruga Lluke Kacaj",
+    "streetDistanceMeters": 11.9
+  },
+  "node/12062123677": {
+    "street": "Rruga Llambi Bonata",
+    "streetDistanceMeters": 28.3
+  },
+  "node/12062123678": {
+    "street": "Rruga Llambi Bonata",
+    "streetDistanceMeters": 31.9
+  },
+  "node/12062123679": {
+    "street": "Rruga Llambi Bonata",
+    "streetDistanceMeters": 3.8
+  },
+  "node/12062123680": {
+    "street": "Rruga Llambi Bonata",
+    "streetDistanceMeters": 18.8
+  },
+  "node/12063978766": {
+    "street": "Rruga Hiqmet Buzi",
+    "streetDistanceMeters": 11.9
+  },
+  "node/12063998337": {
+    "street": "Unaza e Madhe e Tiranës",
+    "streetDistanceMeters": 15.0
+  },
+  "node/12065329106": {
+    "street": "Rruga Shpatajt",
+    "streetDistanceMeters": 3.6
+  },
+  "node/12065329107": {
+    "street": "Rruga Tanush Frashëri",
+    "streetDistanceMeters": 17.3
+  },
+  "node/12072323838": {
+    "street": "Rruga Dalip Zavalani",
+    "streetDistanceMeters": 29.5
+  },
+  "node/12072422960": {
+    "street": "Rruga Ali Visha",
+    "streetDistanceMeters": 23.1
+  },
+  "node/12072422963": {
+    "street": "Rruga Drago Siliqi",
+    "streetDistanceMeters": 4.1
+  },
+  "node/12072424442": {
+    "street": "Rruga Pjetër Budi",
+    "streetDistanceMeters": 13.2
+  },
+  "node/12076104568": {
+    "street": "Rruga Haki Shehu",
+    "streetDistanceMeters": 23.3
+  },
+  "node/12076167184": {
+    "street": "Rruga Hajredin Kumbaro",
+    "streetDistanceMeters": 4.4
+  },
+  "node/12076168363": {
+    "street": "Rruga Herman Gmeiner",
+    "streetDistanceMeters": 2.6
+  },
+  "node/12076168368": {
+    "street": "Rruga Herman Gmeiner",
+    "streetDistanceMeters": 27.9
+  },
+  "node/12076184604": {
+    "street": "Rruga Herman Gmeiner",
+    "streetDistanceMeters": 4.5
+  },
+  "node/12076184613": {
+    "street": "Rruga Herman Gmeiner",
+    "streetDistanceMeters": 20.7
+  },
+  "node/12079186245": {
+    "street": "Rruga Sejfi Vllamasi",
+    "streetDistanceMeters": 44.6
+  },
+  "node/12084016841": {
+    "street": "Rruga Dalip Zavalani",
+    "streetDistanceMeters": 2.3
+  },
+  "node/12084125099": {
+    "street": "Rruga Faik Konica",
+    "streetDistanceMeters": 8.4
+  },
+  "node/12088050254": {
+    "street": "Rruga Myslym Keta",
+    "streetDistanceMeters": 2.4
+  },
+  "node/12088077273": {
+    "street": "Rruga Halit Bega",
+    "streetDistanceMeters": 15.9
+  },
+  "node/12091116971": {
+    "street": "Rruga Jakov Xoxa",
+    "streetDistanceMeters": 24.9
+  },
+  "node/12091143130": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 37.1
+  },
+  "node/12105370023": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 19.3
+  },
+  "node/12105833866": {
+    "street": "Rruga Gjolekë Kokona",
+    "streetDistanceMeters": 27.4
+  },
+  "node/12105833867": {
+    "street": "Rruga Gjolekë Kokona",
+    "streetDistanceMeters": 3.6
+  },
+  "node/12105833868": {
+    "street": "Rruga Gjolekë Kokona",
+    "streetDistanceMeters": 7.6
+  },
+  "node/12105833871": {
+    "street": "Rruga Gjolekë Kokona",
+    "streetDistanceMeters": 17.8
+  },
+  "node/12105833872": {
+    "street": "Rruga Gjolekë Kokona",
+    "streetDistanceMeters": 17.3
+  },
+  "node/12105833876": {
+    "street": "Rruga Gjolekë Kokona",
+    "streetDistanceMeters": 6.0
+  },
+  "node/12105833894": {
+    "street": "Rruga Gjolekë Kokona",
+    "streetDistanceMeters": 15.7
+  },
+  "node/12107108841": {
+    "street": "Rruga Kostaq Cipo",
+    "streetDistanceMeters": 7.2
+  },
+  "node/12108074208": {
+    "street": "Rruga Dali Ndreu",
+    "streetDistanceMeters": 10.8
+  },
+  "node/12108074216": {
+    "street": "Rruga Teodor Muzaka",
+    "streetDistanceMeters": 9.2
+  },
+  "node/12108108769": {
+    "street": "Rruga Dali Ndreu",
+    "streetDistanceMeters": 2.4
+  },
+  "node/12108108770": {
+    "street": "Rruga Dali Ndreu",
+    "streetDistanceMeters": 3.0
+  },
+  "node/12108108775": {
+    "street": "Rruga Dali Ndreu",
+    "streetDistanceMeters": 5.1
+  },
+  "node/12108108783": {
+    "street": "Rruga Dali Ndreu",
+    "streetDistanceMeters": 6.0
+  },
+  "node/12108108785": {
+    "street": "Rruga Dali Ndreu",
+    "streetDistanceMeters": 3.8
+  },
+  "node/12108108786": {
+    "street": "Rruga Shemsi Haka",
+    "streetDistanceMeters": 4.8
+  },
+  "node/12111616292": {
+    "street": "Rruga Marie Logoreci",
+    "streetDistanceMeters": 28.1
+  },
+  "node/12111616297": {
+    "street": "Rruga Kristo Dako",
+    "streetDistanceMeters": 26.2
+  },
+  "node/12111616298": {
+    "street": "Rruga Kristo Dako",
+    "streetDistanceMeters": 26.8
+  },
+  "node/12111616299": {
+    "street": "Rruga Kristo Dako",
+    "streetDistanceMeters": 18.4
+  },
+  "node/12111663437": {
+    "street": "Rruga Sadik Petrela",
+    "streetDistanceMeters": 28.5
+  },
+  "node/12111663438": {
+    "street": "Rruga Sadik Petrela",
+    "streetDistanceMeters": 32.1
+  },
+  "node/12137890365": {
+    "street": "Rruga Hysen Loci",
+    "streetDistanceMeters": 76.6
+  },
+  "node/12137903705": {
+    "street": "Rruga Bajo Topulli",
+    "streetDistanceMeters": 18.9
+  },
+  "node/12138419992": {
+    "street": "Rruga Veli Dedi",
+    "streetDistanceMeters": 31.2
+  },
+  "node/12138419993": {
+    "street": "Rruga Veli Dedi",
+    "streetDistanceMeters": 40.4
+  },
+  "node/12141005283": {
+    "street": "Rruga Ali Shefqeti",
+    "streetDistanceMeters": 60.6
+  },
+  "node/12141005284": {
+    "street": "Rruga Ali Shefqeti",
+    "streetDistanceMeters": 40.0
+  },
+  "node/12158194187": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/12158255789": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 64.8
+  },
+  "node/12159974619": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/12163400974": {
+    "street": "Rruga Teki Selenica",
+    "streetDistanceMeters": 24.6
+  },
+  "node/12168515289": {
+    "street": "Rruga Rexhep Shala",
+    "streetDistanceMeters": 40.7
+  },
+  "node/12168515290": {
+    "street": "Rruga Rexhep Shala",
+    "streetDistanceMeters": 39.8
+  },
+  "node/12177381268": {
+    "street": "Rruga Kokonozeve",
+    "streetDistanceMeters": 10.6
+  },
+  "node/12177381269": {
+    "street": "Rruga Kokonozeve",
+    "streetDistanceMeters": 37.2
+  },
+  "node/12193645178": {
+    "street": "Rruga Pasho Hysa",
+    "streetDistanceMeters": 11.4
+  },
+  "node/12193714504": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 4.7
+  },
+  "node/12193714511": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 4.8
+  },
+  "node/12193714512": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 5.7
+  },
+  "node/12193714513": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 5.4
+  },
+  "node/12194522486": {
+    "street": "Rruga Namik Delvina",
+    "streetDistanceMeters": 3.3
+  },
+  "node/12194548177": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 4.8
+  },
+  "node/12194575504": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 4.7
+  },
+  "node/12194575523": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 21.1
+  },
+  "node/12195787574": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 41.8
+  },
+  "node/12195814364": {
+    "street": "Rruga Pjetër Budi",
+    "streetDistanceMeters": 8.7
+  },
+  "node/12195869538": {
+    "street": "Rruga Idriz Dollaku",
+    "streetDistanceMeters": 15.6
+  },
+  "node/12195869543": {
+    "street": "Rruga Tanush Topia",
+    "streetDistanceMeters": 16.1
+  },
+  "node/12195869550": {
+    "street": "Rruga Idriz Dollaku",
+    "streetDistanceMeters": 5.0
+  },
+  "node/12197134887": {
+    "street": "Rruga Mark Zeqiri",
+    "streetDistanceMeters": 4.3
+  },
+  "node/12197134888": {
+    "street": "Rruga Mark Zeqiri",
+    "streetDistanceMeters": 6.6
+  },
+  "node/12197134889": {
+    "street": "Rruga Mark Zeqiri",
+    "streetDistanceMeters": 20.9
+  },
+  "node/12197134893": {
+    "street": "Belhause",
+    "streetDistanceMeters": 38.7
+  },
+  "node/12197140301": {
+    "street": "Rruga Mark Zeqiri",
+    "streetDistanceMeters": 2.0
+  },
+  "node/12207403560": {
+    "street": "Rruga Irfan Tërshana",
+    "streetDistanceMeters": 57.9
+  },
+  "node/12207468812": {
+    "street": "Rruga Irfan Tërshana",
+    "streetDistanceMeters": 32.9
+  },
+  "node/12212477607": {
+    "street": "Rruga Oso Kuka",
+    "streetDistanceMeters": 40.4
+  },
+  "node/12212477615": {
+    "street": "Rruga Oso Kuka",
+    "streetDistanceMeters": 5.7
+  },
+  "node/12228603908": {
+    "street": null,
+    "streetDistanceMeters": null
+  },
+  "node/12228624149": {
+    "street": "Rruga Shaban Bardhoshi",
+    "streetDistanceMeters": 30.3
+  },
+  "node/12236642952": {
+    "street": "Rruga Enver Preza",
+    "streetDistanceMeters": 10.2
+  },
+  "node/12302119383": {
+    "street": "Rruga Mine Peza",
+    "streetDistanceMeters": 10.2
+  },
+  "node/12331393952": {
+    "street": "Rruga Ullishtes",
+    "streetDistanceMeters": 37.1
+  },
+  "node/12582994376": {
+    "street": "Rruga David Selenica",
+    "streetDistanceMeters": 32.6
+  },
+  "node/12617900262": {
+    "street": "Rruga Bardhok Biba",
+    "streetDistanceMeters": 9.0
+  },
+  "node/12621046760": {
+    "street": "Rruga Teodor Keko",
+    "streetDistanceMeters": 17.3
+  },
+  "node/12898772086": {
+    "street": "Rruga Dylbere Vaqari",
+    "streetDistanceMeters": 6.0
+  },
+  "node/12898772087": {
+    "street": "Rruga Fitnete Vaqari",
+    "streetDistanceMeters": 6.7
+  },
+  "node/14001159406": {
+    "street": "Rruga Brigada VIII",
+    "streetDistanceMeters": 15.6
+  },
+  "node/14001324455": {
+    "street": "Bulevardi Zhan d'Ark",
+    "streetDistanceMeters": 19.0
+  },
+  "node/14128792849": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 57.1
+  },
+  "node/14128792850": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 29.0
+  },
+  "node/14128792851": {
+    "street": "Rruga Kongresi i Manastirit",
+    "streetDistanceMeters": 9.9
+  },
+  "node/14281983751": {
+    "street": "Rruga Jani Vreto",
+    "streetDistanceMeters": 11.5
+  },
+  "node/14324701072": {
+    "street": "Rruga Selim Brahja",
+    "streetDistanceMeters": 43.3
+  },
+  "node/14334417246": {
+    "street": "Rruga Panorama",
+    "streetDistanceMeters": 11.3
+  },
+  "node/14460546173": {
+    "street": "Rruga Xhavit Shyqyri Demneri",
+    "streetDistanceMeters": 27.3
+  }
+}

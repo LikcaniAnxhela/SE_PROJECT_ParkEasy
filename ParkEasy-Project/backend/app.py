@@ -1,4 +1,4 @@
-
+﻿
 from flask import Flask, jsonify, request, send_from_directory
 from pathlib import Path
 from urllib.parse import urlparse, unquote, urlencode
@@ -33,6 +33,8 @@ CACHE_DURATION = 300
 SEARCH_RADIUS_METERS = 1500
 MAX_SEARCH_RESULTS = 30
 
+ROAD_MATCHES_FILE = PROJECT_ROOT / "parking_road_matches.json"
+
 parking_cache = {
     "data": None,
     "updated_at": 0
@@ -41,6 +43,8 @@ parking_cache = {
 geocode_cache = {}
 geocode_lock = threading.Lock()
 last_geocode_request = 0
+
+_road_matches_cache = None
 
 
 def get_database_connection():
@@ -58,6 +62,133 @@ def get_database_connection():
         ssl_context=True,
         timeout=15
     )
+
+
+def load_road_matches():
+    global _road_matches_cache
+
+    if _road_matches_cache is not None:
+        return _road_matches_cache
+
+    try:
+        with open(
+            ROAD_MATCHES_FILE,
+            "r",
+            encoding="utf-8"
+        ) as file:
+            raw_matches = json.load(file)
+
+        _road_matches_cache = {}
+
+        for osm_id, match in raw_matches.items():
+            full_id = str(osm_id).strip()
+            numeric_id = full_id.split("/")[-1]
+
+            # Keep both ID formats for reliable matching.
+            _road_matches_cache[full_id] = match
+            _road_matches_cache[numeric_id] = match
+
+        print(
+            f"Loaded {len(raw_matches)} parking road matches."
+        )
+
+    except (OSError, json.JSONDecodeError) as error:
+        app.logger.warning(
+            "Could not load parking road matches: %s",
+            error
+        )
+        _road_matches_cache = {}
+
+    return _road_matches_cache
+
+
+def get_parking_street(osm_id):
+    if not osm_id:
+        return None
+
+    matches = load_road_matches()
+
+    full_id = str(osm_id).strip()
+
+    # First try the complete OSM ID.
+    match = matches.get(full_id)
+
+    # Then try the numeric ID.
+    if not match:
+        normalized_id = full_id.split("/")[-1]
+        match = matches.get(normalized_id)
+
+    if not match:
+        return None
+
+    return match.get("street")
+
+
+def get_local_parking_locations():
+    geojson_path = PROJECT_ROOT / "tirana_parking.geojson"
+
+    if not geojson_path.exists():
+        raise FileNotFoundError(
+            f"Parking GeoJSON file not found: {geojson_path}"
+        )
+
+    with open(
+        geojson_path,
+        "r",
+        encoding="utf-8"
+    ) as file:
+        data = json.load(file)
+
+    locations = []
+
+    for index, feature in enumerate(
+        data.get("features", []),
+        start=1
+    ):
+        geometry = feature.get("geometry") or {}
+        properties = feature.get("properties") or {}
+
+        if geometry.get("type") != "Point":
+            continue
+
+        coordinates = geometry.get("coordinates") or []
+
+        if len(coordinates) < 2:
+            continue
+
+        longitude = coordinates[0]
+        latitude = coordinates[1]
+
+        if longitude is None or latitude is None:
+            continue
+
+        osm_id = properties.get("@id") or feature.get("id")
+
+        locations.append({
+            "id": feature.get("id") or index,
+            "osmId": osm_id,
+            "name": properties.get("name") or "Unnamed parking",
+            "area": "Tirana",
+            "street": get_parking_street(osm_id),
+            "latitude": float(latitude),
+            "longitude": float(longitude),
+            "parkingType": properties.get("parking"),
+            "access": properties.get("access"),
+            "capacity": properties.get("capacity"),
+            "available": None,
+            "reportedAt": None
+        })
+
+    if not locations:
+        raise ValueError(
+            "No valid parking locations found in GeoJSON."
+        )
+
+    print(
+        f"Loaded {len(locations)} parking locations from local GeoJSON."
+    )
+
+    return locations
 
 
 def get_parking_locations():
@@ -82,31 +213,58 @@ def get_parking_locations():
         """)
 
         rows = cursor.fetchall()
-        locations = []
 
-        for row in rows:
-            locations.append({
-                "id": row[0],
-                "osmId": row[1],
-                "name": row[2] or f"Parking location {row[0]}",
-                "area": "Tirana",
-                "latitude": float(row[3]),
-                "longitude": float(row[4]),
-                "parkingType": row[5],
-                "access": row[6],
-                "capacity": None,
-                "available": None,
-                "reportedAt": None
-            })
+        if rows:
+            locations = []
 
-        return locations
+            for row in rows:
+                osm_id = row[1]
+
+                locations.append({
+                    "id": row[0],
+                    "osmId": osm_id,
+                    "name": row[2] or "Unnamed parking",
+                    "area": "Tirana",
+                    "street": get_parking_street(osm_id),
+                    "latitude": float(row[3]),
+                    "longitude": float(row[4]),
+                    "parkingType": row[5],
+                    "access": row[6],
+                    "capacity": None,
+                    "available": None,
+                    "reportedAt": None
+                })
+
+            print(
+                f"Loaded {len(locations)} parking locations from Neon."
+            )
+
+            return locations
+
+        print(
+            "Neon returned no parking locations. Using local GeoJSON."
+        )
+
+    except Exception as error:
+        app.logger.warning(
+            "Neon database unavailable. Using local GeoJSON. Error: %s",
+            error
+        )
 
     finally:
         if cursor:
-            cursor.close()
+            try:
+                cursor.close()
+            except Exception:
+                pass
 
         if connection:
-            connection.close()
+            try:
+                connection.close()
+            except Exception:
+                pass
+
+    return get_local_parking_locations()
 
 
 def get_cached_parking_locations():
@@ -179,7 +337,9 @@ def geocode_location(query):
     }
 
     with geocode_lock:
-        wait_time = 1.1 - (time.monotonic() - last_geocode_request)
+        wait_time = 1.1 - (
+            time.monotonic() - last_geocode_request
+        )
 
         if wait_time > 0:
             time.sleep(wait_time)
@@ -188,7 +348,9 @@ def geocode_location(query):
 
         try:
             with urlopen(request_object, timeout=12) as response:
-                results = json.loads(response.read().decode("utf-8"))
+                results = json.loads(
+                    response.read().decode("utf-8")
+                )
 
         finally:
             last_geocode_request = time.monotonic()
@@ -199,7 +361,10 @@ def geocode_location(query):
     location = {
         "latitude": float(results[0]["lat"]),
         "longitude": float(results[0]["lon"]),
-        "displayName": results[0].get("display_name", search_query)
+        "displayName": results[0].get(
+            "display_name",
+            search_query
+        )
     }
 
     geocode_cache[normalized_query] = location
@@ -218,13 +383,15 @@ def parking_spaces():
         return jsonify(get_cached_parking_locations())
 
     except Exception:
-        app.logger.exception("Could not retrieve parking locations")
+        app.logger.exception(
+            "Could not retrieve parking locations"
+        )
 
         if parking_cache["data"] is not None:
             return jsonify(parking_cache["data"])
 
         return jsonify({
-            "error": "Could not load parking locations from the database."
+            "error": "Could not load parking locations."
         }), 503
 
 

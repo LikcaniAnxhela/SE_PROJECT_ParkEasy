@@ -1207,3 +1207,483 @@ select {
         transition-duration: 0.01ms !important;
     }
 }
+/* MAP AND VIEW TOGGLE */
+
+.view-toggle {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 20px;
+}
+
+.view-toggle button {
+    padding: 11px 24px;
+    border: 1px solid #383d46;
+    border-radius: 10px;
+    background: #272b33;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.view-toggle button.active {
+    background: #c5f467;
+    border-color: #c5f467;
+    color: #111318;
+}
+
+.view-toggle button:hover {
+    border-color: #c5f467;
+}
+
+.parking-map {
+    width: 100%;
+    height: 550px;
+    margin: 20px 0;
+    border: 1px solid #383d46;
+    border-radius: 16px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.map-popup {
+    min-width: 170px;
+    line-height: 1.5;
+}
+
+.map-popup strong {
+    font-size: 14px;
+}
+
+.map-popup p {
+    margin: 5px 0;
+}
+
+/* =========================================
+   PARKEASY APP LAYOUT
+   DESKTOP SIDEBAR + MOBILE NAVIGATION
+========================================= */
+
+.app-sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 1000;
+    width: 255px;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 20px 22px;
+    background: #191d25;
+    border-right: 1px solid var(--border);
+}
+
+.sidebar-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 55px;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1.3px;
+}
+
+.sidebar-heading {
+    margin: 0 0 14px 10px;
+    color: #77818d;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 47px;
+    padding: 11px 13px;
+    border-radius: 12px;
+    color: #c0c6cf;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.sidebar-link span {
+    width: 23px;
+    text-align: center;
+    color: #aeb7c2;
+    font-size: 21px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    color: var(--primary);
+    background: rgba(197, 244, 103, 0.09);
+}
+
+.sidebar-link.active span {
+    color: var(--primary);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    margin-bottom: 25px;
+}
+
+.sidebar-location {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 10px 0;
+    border-top: 1px solid var(--border);
+    color: #b7c0ca;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.app-main {
+    min-height: 100vh;
+    margin-left: 255px;
+}
+
+.app-main > main {
+    width: 100%;
+}
+
+.app-main .container {
+    width: min(92%, 1300px);
+}
+
+/* MOBILE HEADER */
+
+.mobile-header {
+    display: none;
+}
+
+.menu-toggle {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.sidebar-overlay {
+    display: none;
+}
+
+.mobile-bottom-nav {
+    display: none;
+}
+
+/* SECONDARY SECTIONS */
+
+.secondary-section {
+    padding-bottom: 35px;
+    scroll-margin-top: 30px;
+}
+
+.secondary-section .parking-panel h2 {
+    margin-top: 7px;
+    font-size: 30px;
+}
+
+.help-steps {
+    display: grid;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.help-steps p {
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: rgba(255,255,255,0.025);
+    color: #d4d9df;
+    font-size: 14px;
+}
+
+.help-steps strong {
+    margin-right: 10px;
+    color: var(--primary);
+}
+
+/* DESKTOP SPACING */
+
+@media (min-width: 701px) {
+    .app-main .hero {
+        min-height: 430px;
+    }
+
+    .app-main .parking-section {
+        padding-bottom: 65px;
+    }
+
+    .app-main .about-section {
+        margin-top: 10px;
+    }
+}
+
+/* MOBILE APPLICATION */
+
+@media (max-width: 700px) {
+
+    html {
+        scroll-padding-top: 85px;
+    }
+
+    body {
+        padding-bottom: calc(76px + env(safe-area-inset-bottom));
+    }
+
+    .app-main {
+        margin-left: 0;
+    }
+
+    .app-main .container {
+        width: 92%;
+    }
+
+    /* MOBILE TOP BAR */
+
+    .mobile-header {
+        position: sticky;
+        top: 0;
+        z-index: 900;
+        height: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 4%;
+        background: rgba(17, 19, 24, 0.96);
+        border-bottom: 1px solid var(--border);
+        backdrop-filter: blur(18px);
+    }
+
+    .mobile-header .logo {
+        font-size: 23px;
+    }
+
+    /* SLIDE-OUT SIDEBAR */
+
+    .app-sidebar {
+        width: min(290px, 85vw);
+        padding: 28px 20px;
+        transform: translateX(-105%);
+        visibility: hidden;
+        transition: transform 0.28s ease, visibility 0.28s ease;
+        box-shadow: 15px 0 45px rgba(0,0,0,0.3);
+    }
+
+    .app-sidebar.open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .sidebar-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 950;
+        display: block;
+        background: rgba(0,0,0,0.65);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .sidebar-overlay.open {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 38px;
+    }
+
+    .sidebar-link {
+        min-height: 52px;
+        font-size: 15px;
+    }
+
+    /* HERO */
+
+    .app-main .hero {
+        padding-top: 38px;
+        padding-bottom: 35px;
+    }
+
+    .hero-visual {
+        min-height: 250px;
+    }
+
+    .hero h1 {
+        margin-top: 17px;
+    }
+
+    /* PARKING SEARCH */
+
+    .parking-section {
+        padding-bottom: 40px;
+    }
+
+    .parking-panel {
+        padding: 19px 14px;
+    }
+
+    .section-heading {
+        gap: 8px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .result-counter {
+        min-width: 65px;
+    }
+
+    .counter-number {
+        font-size: 19px;
+    }
+
+    .filters {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-box {
+        grid-column: 1 / -1;
+        min-height: 54px;
+    }
+
+    .search-box input {
+        font-size: 14px;
+    }
+
+    .filter-select {
+        min-height: 49px;
+    }
+
+    .filter-select select {
+        font-size: 12px;
+    }
+
+    .view-toggle {
+        margin: 18px 0;
+    }
+
+    .view-toggle button {
+        flex: 1;
+        min-height: 45px;
+    }
+
+    .parking-map {
+        height: 65vh;
+        min-height: 350px;
+        margin: 15px 0;
+    }
+
+    .parking-card {
+        padding: 17px;
+        border-radius: 18px;
+    }
+
+    .directions-button {
+        min-height: 46px;
+        font-size: 13px;
+    }
+
+    /* MOBILE BOTTOM NAVIGATION */
+
+    .mobile-bottom-nav {
+        position: fixed;
+        z-index: 800;
+        inset: auto 0 0;
+        min-height: 68px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+        background: rgba(25, 29, 37, 0.97);
+        border-top: 1px solid var(--border);
+        backdrop-filter: blur(18px);
+    }
+
+    .bottom-nav-link {
+        min-width: 65px;
+        min-height: 52px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        border-radius: 12px;
+        color: #aab2bd;
+    }
+
+    .bottom-nav-link span {
+        font-size: 23px;
+        line-height: 1.2;
+    }
+
+    .bottom-nav-link small {
+        font-size: 10px;
+        font-weight: 600;
+    }
+
+    .bottom-nav-link.active {
+        color: var(--primary);
+    }
+
+    /* ABOUT AND FOOTER */
+
+    .about-section {
+        padding-top: 35px;
+    }
+
+    .footer-inner {
+        padding-bottom: 15px;
+    }
+
+    .secondary-section {
+        padding-bottom: 25px;
+    }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+    .mobile-header .logo {
+        font-size: 20px;
+    }
+
+    .bottom-nav-link {
+        min-width: 55px;
+    }
+
+    .bottom-nav-link small {
+        font-size: 9px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+}
+
+/* REDUCE MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .app-sidebar,
+    .sidebar-overlay {
+        transition: none;
+    }
+}

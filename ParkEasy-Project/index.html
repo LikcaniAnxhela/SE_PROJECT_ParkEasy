@@ -1,409 +1,354 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Find parking locations across Tirana with ParkEasy.">
-
+    <meta name="description" content="Find parking locations across Tirana with ParkEasy.">
     <meta name="theme-color" content="#111318">
 
     <title>ParkEasy | Find Your Spot</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
-
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 
 <body>
 
-    <header class="header">
+    <!-- MOBILE HEADER -->
+    <header class="mobile-header">
+        <button
+            id="menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-controls="app-sidebar"
+            aria-expanded="false">
+            ☰
+        </button>
 
-        <nav class="navbar container" aria-label="Main navigation">
+        <a href="#home" class="logo">
+            <span class="logo-icon">P</span>
+            <span>park<span class="accent">easy.</span></span>
+        </a>
 
-            <a href="#home" class="logo" aria-label="ParkEasy home">
+        <span class="mobile-location">Tirana</span>
+    </header>
 
-                <span class="logo-icon">P</span>
+    <!-- SIDEBAR OVERLAY -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
 
-                <span>park<span class="accent">easy.</span></span>
+    <!-- SIDEBAR -->
+    <aside id="app-sidebar" class="app-sidebar">
 
+        <a href="#home" class="sidebar-logo">
+            <span class="logo-icon">P</span>
+            <span>park<span class="accent">easy.</span></span>
+        </a>
+
+        <p class="sidebar-heading">MENU</p>
+
+        <nav class="sidebar-nav" aria-label="Main navigation">
+
+            <a href="#home" class="sidebar-link active">
+                <span class="sidebar-icon">⌂</span>
+                <span>Dashboard</span>
             </a>
 
-            <div class="nav-links">
+            <a href="#parking" class="sidebar-link">
+                <span class="sidebar-icon">P</span>
+                <span>Find Parking</span>
+            </a>
 
-                <a class="active" href="#home">Home</a>
-
-                <a href="#parking">Find Parking</a>
-
-                <a href="#about">About</a>
-
-            </div>
-
-            <div class="location">
-
-                <span class="location-dot"></span>
-
-                Tirana, Albania
-
-            </div>
+            <a href="#about" class="sidebar-link">
+                <span class="sidebar-icon">ⓘ</span>
+                <span>About ParkEasy</span>
+            </a>
 
         </nav>
 
-    </header>
-
-
-    <main>
-
-        <section class="hero container" id="home">
-
-            <div class="hero-content">
-
-                <span class="eyebrow">
-
-                    <span class="eyebrow-line"></span>
-
-                    YOUR CITY. YOUR PARKING.
-
-                </span>
-
-                <h1>
-
-                    Find your spot.<br>
-
-                    <span class="accent">Enjoy your city.</span>
-
-                </h1>
-
-                <p>
-
-                    Discover parking locations across Tirana.
-
-                    Spend less time searching and more time living.
-
-                </p>
-
-                <a href="#parking" class="primary-button">
-
-                    Find Parking
-
-                    <span aria-hidden="true">→</span>
-
-                </a>
-
-                <div class="hero-note">
-
-                    <span class="hero-note-icon">✓</span>
-
-                    A simpler way to find your next parking spot
-
+        <div class="sidebar-bottom">
+            <div class="sidebar-location">
+                <span class="location-dot"></span>
+                <div>
+                    <strong>Tirana, Albania</strong>
+                    <small>Your current city</small>
                 </div>
-
             </div>
 
-
-            <div class="hero-visual"
-                 aria-label="Illustration of a car near a parking location in Tirana">
-
-                <div class="visual-glow"></div>
-
-                <div class="visual-skyline skyline-back">
-
-                    <span></span><span></span><span></span>
-                    <span></span><span></span><span></span>
-
-                </div>
-
-                <div class="visual-building building-one">
-
-                    <div class="building-roof"></div>
-
-                    <div class="building-windows"></div>
-
-                </div>
-
-                <div class="visual-building building-two">
-
-                    <div class="building-windows"></div>
-
-                </div>
-
-                <div class="visual-tower">
-
-                    <div class="tower-roof"></div>
-
-                    <div class="tower-clock">◷</div>
-
-                    <div class="tower-body"></div>
-
-                </div>
-
-                <div class="parking-pin">
-
-                    <span>P</span>
-
-                </div>
-
-                <div class="road"></div>
-
-                <div class="road-line"></div>
-
-                <div class="hero-car">
-
-                    <div class="car-top"></div>
-
-                    <div class="car-body"></div>
-
-                    <div class="car-window"></div>
-
-                    <div class="car-wheel wheel-left"></div>
-
-                    <div class="car-wheel wheel-right"></div>
-
-                    <div class="car-light"></div>
-
-                </div>
-
-                <div class="visual-caption">
-
-                    <span class="caption-dot"></span>
-
-                    PARK SMARTER IN TIRANA
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section class="parking-section container" id="parking">
-
-            <div class="parking-panel">
-
-                <div class="section-heading">
-
-                    <div>
-
-                        <span class="section-kicker">FIND YOUR SPACE</span>
-
-                        <h2>
-                            Discover parking<span class="accent">.</span>
-                        </h2>
-
-                        <p class="section-description">
-
-                            Find parking locations near your chosen street
-                            or explore the four main areas of Tirana.
-
-                        </p>
-
-                    </div>
-
-                    <div class="result-counter">
-
-                        <span class="counter-number" id="result-count">
-                            Loading...
-                        </span>
-
-                        <span class="counter-label">in Tirana</span>
-
-                    </div>
-
-                </div>
-
-
-                <p class="demo-notice">
-
-                    <span class="notice-dot"></span>
-
-                    Parking locations sourced from OpenStreetMap.
-                    Live space availability is not currently provided.
-
-                </p>
-
-
-                <div class="filters">
-
-                    <label class="search-box">
-
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-
-                            <circle cx="11" cy="11" r="7"></circle>
-
-                            <path d="m16 16 4 4"></path>
-
-                        </svg>
-
-                        <input
-                            type="search"
-                            id="search-input"
-                            placeholder="Enter a street name and press Enter..."
-                            aria-label="Search for parking near a street">
-
-                    </label>
-
-
-                    <label class="filter-select">
-
-                        <span class="sr-only">Filter by area</span>
-
-                        <select id="area-filter" aria-label="Filter by area">
-
-                            <option value="all">All areas</option>
-
-                            <option value="Qendër">Qendër</option>
-
-                            <option value="Blloku">Blloku</option>
-
-                            <option value="Liqeni">Liqeni</option>
-
-                            <option value="Komuna e Parisit">
-                                Komuna e Parisit
-                            </option>
-
-                        </select>
-
-                    </label>
-
-
-                    <label class="filter-select">
-
-                        <span class="sr-only">
-                            Filter by availability
-                        </span>
-
-                        <select id="status-filter"
-                                aria-label="Filter by availability">
-
-                            <option value="all">All statuses</option>
-
-                            <option value="available">Available</option>
-
-                            <option value="full">Full</option>
-
-                            <option value="unknown">Unknown</option>
-
-                        </select>
-
-                    </label>
-
-                </div>
-
-
-                <div class="parking-grid"
-                     id="parking-list"
-                     aria-live="polite">
-                </div>
-
-
-                <p id="no-results" class="no-results" hidden>
-
-                    No parking locations match your search.
-
-                </p>
-
-
-                <p class="section-description">
-
-                    Area filters use approximate neighbourhood centres.
-                    Street searches show locations within approximately
-                    700 metres of the matched location.
-
-                </p>
-
-                <p class="section-description">
-
-                    Map data © OpenStreetMap contributors.
-
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <section class="about-section container" id="about">
-
-            <div class="about-label">ABOUT THE PROJECT</div>
-
-            <div class="about-content">
-
-                <h2>
-
-                    Making city parking<br>
-
-                    <span class="accent">a little easier.</span>
-
-                </h2>
-
-                <div class="about-text">
-
-                    <p>
-
-                        ParkEasy helps drivers discover parking locations
-                        across Tirana through a simple, convenient and
-                        mobile-friendly platform.
-
-                    </p>
-
-                    <p>
-
-                        Parking locations are sourced from OpenStreetMap.
-                        Availability and capacity information are not
-                        currently available in real time.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="about-bottom">
-
-                <span>DESIGNED FOR EVERYDAY CITY LIFE</span>
-
-                <span class="about-symbol">P</span>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <footer class="footer">
-
-        <div class="footer-inner container">
-
-            <a href="#home" class="footer-logo">
-
-                Park<span class="accent">Easy.</span>
-
-            </a>
-
-            <p>Built for a better city experience.</p>
-
-            <span>© 2026 ParkEasy</span>
-
+            <p>ParkEasy © 2026</p>
         </div>
 
-    </footer>
+    </aside>
 
+    <!-- MAIN CONTENT -->
+    <div class="app-main">
 
+        <main>
+
+            <!-- HERO -->
+            <section class="hero container" id="home">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        YOUR CITY. YOUR PARKING.
+                    </span>
+
+                    <h1>
+                        Find your spot.<br>
+                        <span class="accent">Enjoy your city.</span>
+                    </h1>
+
+                    <p>
+                        Discover parking locations across Tirana.
+                        Spend less time searching and more time living.
+                    </p>
+
+                    <a href="#parking" class="primary-button">
+                        Find Parking <span aria-hidden="true">→</span>
+                    </a>
+
+                    <div class="hero-note">
+                        <span class="hero-note-icon">✓</span>
+                        A simpler way to find your next parking spot
+                    </div>
+
+                </div>
+
+                <div class="hero-visual"
+                     aria-label="Illustration of a car near a parking location in Tirana">
+
+                    <div class="visual-glow"></div>
+                    <div class="visual-skyline"></div>
+
+                    <div class="visual-building building-one"></div>
+                    <div class="visual-building building-two"></div>
+
+                    <div class="visual-tower">
+                        <div class="tower-roof"></div>
+                        <div class="tower-clock">◷</div>
+                        <div class="tower-body"></div>
+                    </div>
+
+                    <div class="parking-pin">P</div>
+
+                    <div class="road"></div>
+                    <div class="road-line"></div>
+
+                    <div class="hero-car">
+                        <div class="car-top"></div>
+                        <div class="car-body"></div>
+                        <div class="car-window"></div>
+                        <div class="car-wheel wheel-left"></div>
+                        <div class="car-wheel wheel-right"></div>
+                        <div class="car-light"></div>
+                    </div>
+
+                    <div class="visual-caption">
+                        PARKING MADE SIMPLE
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- PARKING -->
+            <section class="parking-section container" id="parking">
+
+                <div class="parking-panel">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <span class="section-kicker">FIND YOUR SPACE</span>
+
+                            <h2>
+                                Discover parking<span class="accent">.</span>
+                            </h2>
+
+                            <p class="section-description">
+                                Find parking locations near your chosen street
+                                or explore the four main areas of Tirana.
+                            </p>
+                        </div>
+
+                        <div class="result-counter">
+                            <span class="counter-number" id="result-count">
+                                Loading...
+                            </span>
+                            <span class="counter-label">in Tirana</span>
+                        </div>
+
+                    </div>
+
+                    <p class="demo-notice">
+                        <span class="notice-dot"></span>
+                        Parking locations sourced from OpenStreetMap.
+                        Live space availability is not currently provided.
+                    </p>
+
+                    <!-- SEARCH AND FILTERS -->
+                    <div class="filters">
+
+                        <label class="search-box">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="11" cy="11" r="7"></circle>
+                                <path d="m16 16 4 4"></path>
+                            </svg>
+
+                            <input
+                                type="search"
+                                id="search-input"
+                                placeholder="Enter a street name and press Enter..."
+                                aria-label="Search for parking near a street">
+                        </label>
+
+                        <label class="filter-select">
+                            <span class="sr-only">Filter by area</span>
+
+                            <select id="area-filter" aria-label="Filter by area">
+                                <option value="all">All areas</option>
+                                <option value="Qendër">Qendër</option>
+                                <option value="Blloku">Blloku</option>
+                                <option value="Liqeni">Liqeni</option>
+                                <option value="Komuna e Parisit">Komuna e Parisit</option>
+                            </select>
+                        </label>
+
+                        <label class="filter-select">
+                            <span class="sr-only">Filter by availability</span>
+
+                            <select id="status-filter" aria-label="Filter by availability">
+                                <option value="all">All statuses</option>
+                                <option value="available">Available</option>
+                                <option value="full">Full</option>
+                                <option value="unknown">Unknown</option>
+                            </select>
+                        </label>
+
+                    </div>
+
+                    <!-- LIST / MAP SWITCH -->
+                    <div class="view-toggle">
+                        <button id="list-view-btn" class="active" type="button">
+                            List
+                        </button>
+
+                        <button id="map-view-btn" type="button">
+                            Map
+                        </button>
+                    </div>
+
+                    <div id="parking-map"
+                         class="parking-map"
+                         style="display: none;">
+                    </div>
+
+                    <div class="parking-grid"
+                         id="parking-list"
+                         aria-live="polite">
+                    </div>
+
+                    <p id="no-results" class="no-results" hidden>
+                        No parking locations match your search.
+                    </p>
+
+                    <p class="section-description">
+                        Area filters use approximate neighbourhood centres.
+                        Street searches show locations within approximately
+                        700 metres of the matched location.
+                    </p>
+
+                    <p class="section-description">
+                        Map data © OpenStreetMap contributors.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- ABOUT -->
+            <section class="about-section container" id="about">
+
+                <div class="about-label">ABOUT THE PROJECT</div>
+
+                <div class="about-content">
+
+                    <h2>
+                        Making city parking<br>
+                        <span class="accent">a little easier.</span>
+                    </h2>
+
+                    <div class="about-text">
+                        <p>
+                            ParkEasy helps drivers discover parking locations
+                            across Tirana through a simple, convenient and
+                            mobile-friendly platform.
+                        </p>
+
+                        <p>
+                            Parking locations are sourced from OpenStreetMap.
+                            Availability and capacity information are not
+                            currently available in real time.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="about-bottom">
+                    <span>DESIGNED FOR EVERYDAY CITY LIFE</span>
+                    <span class="about-symbol">P</span>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-inner container">
+
+                <a href="#home" class="footer-logo">
+                    Park<span class="accent">Easy.</span>
+                </a>
+
+                <p>Built for a better city experience.</p>
+
+                <span>© 2026 ParkEasy</span>
+
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+
+        <a href="#home" class="mobile-nav-link active">
+            <span>⌂</span>
+            <small>Home</small>
+        </a>
+
+        <a href="#parking" class="mobile-nav-link">
+            <span>P</span>
+            <small>Parking</small>
+        </a>
+
+        <a href="#about" class="mobile-nav-link">
+            <span>ⓘ</span>
+            <small>About</small>
+        </a>
+
+    </nav>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="js/app.js"></script>
 
 </body>
-
 </html>
